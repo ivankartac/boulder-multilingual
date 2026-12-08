@@ -127,7 +127,7 @@ class Attraction:
             phone=data['phone'],
             postcode=data['postcode'],
             pricerange=PriceRange(data['pricerange']),
-            type=data['type']
+            type=data['type'],
         )
 
     def to_dict(self) -> dict:
@@ -289,15 +289,23 @@ class Restaurant:
         return result
 
 
+DEFAULT_DB_LANGUAGE = "en"
+
+
 class BaseModelDB(ABC):
-    def __init__(self, data: dict):
-        self.df = pd.DataFrame.from_dict(data)
+    def __init__(self, data: list[dict], language: str = DEFAULT_DB_LANGUAGE):
+        self.language = language
+        self.df = pd.DataFrame.from_dict(self._localize(data))
 
     @classmethod
-    def from_json(cls, json_file_path: str) -> type['BaseModelDB']:
+    def from_json(cls, json_file_path: str, language: str = DEFAULT_DB_LANGUAGE) -> 'BaseModelDB':
         with open(json_file_path, 'r') as f:
             data = json.load(f)
-        return cls(data)
+        return cls(data, language=language)
+
+    def _localize(self, data: list[dict]) -> list[dict]:
+        """Resolve language-specific fields of the raw records to `self.language`."""
+        return data
 
     @property
     @abstractmethod
@@ -334,6 +342,16 @@ class AttractionDB(BaseModelDB):
     @property
     def model(self) -> type[Attraction]:
         return Attraction
+
+    def _localize(self, data: list[dict]) -> list[dict]:
+        localized = []
+        for record in data:
+            openhours = record.get('openhours')
+            if isinstance(openhours, dict):
+                text = openhours.get(self.language) or openhours.get(DEFAULT_DB_LANGUAGE)
+                record = {**record, 'openhours': text}
+            localized.append(record)
+        return localized
 
     def query(
         self,

@@ -1,0 +1,3334 @@
+{
+  "train_ticket_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找一班从{{ departure }}到{{ destination }}的火车，{{ weekday }}出发，时间在{{ start_time }}到{{ end_time }}之间。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "有一班火车在{{ leave_at }}出发，这个时间适合您吗？"
+      },
+      {
+        "role": "user",
+        "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询一下从{{ departure }}去{{ destination }}的列车，{{ weekday }}那天走，出发时间希望在{{ start_time }}和{{ end_time }}这个范围内。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "有趟列车是{{ leave_at }}发车的，您看这个时间行吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要订一趟{{ departure }}开往{{ destination }}的火车票，{{ weekday }}走，发车时间最好在{{ start_time }}到{{ end_time }}之间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "我找到一趟{{ leave_at }}发车的列车，您觉得这个时间可以吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查一下{{ departure }}到{{ destination }}的火车班次，{{ weekday }}那天出发，希望发车时间是{{ start_time }}至{{ end_time }}这段时间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "有一班列车{{ leave_at }}发车，您看这个时间合适吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ departure }}出发到{{ destination }}的火车票，{{ weekday }}那天的，出发时间希望在{{ start_time }}到{{ end_time }}这个时间段。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "这里有一趟火车{{ leave_at }}出发，您看这个时间方便吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询{{ departure }}前往{{ destination }}的列车，{{ weekday }}那天，发车时间在{{ start_time }}和{{ end_time }}这个区间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "找到一趟列车是{{ leave_at }}开车的，您看这个时间怎么样？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询{{ departure }}到{{ destination }}的火车，{{ weekday }}那天出发，出发时间要在{{ start_time }}跟{{ end_time }}之间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "有一趟火车{{ leave_at }}发车，您觉得这个时间合适吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查一下{{ departure }}到{{ destination }}的火车，{{ weekday }}那天的，希望发车时间能在{{ start_time }}跟{{ end_time }}这个范围。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "我这边查到一班火车{{ leave_at }}发车，您看这个时间可以吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想订{{ departure }}开往{{ destination }}的火车票，{{ weekday }}那天走，发车时间要在{{ start_time }}跟{{ end_time }}这段时间里。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "有趟列车{{ leave_at }}出发，您看这个时间行不行？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查一班{{ departure }}去{{ destination }}的火车，{{ weekday }}那天出发，时间要在{{ start_time }}到{{ end_time }}这个时段。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "查到一班火车{{ leave_at }}开出，您看这个时间适合您吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ departure }}到{{ destination }}的火车班次，{{ weekday }}那天的，发车时间希望是{{ start_time }}至{{ end_time }}这个时间段。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "这边有一班火车{{ leave_at }}开出，您看这个时间适合吗？"
+        },
+        {
+          "role": "user",
+          "content": "能先帮我算一下总价吗？一共是{{ num_people }}人。{{ person_string }}需要多少钱？"
+        }
+      ]
+    ]
+  },
+  "accommodation_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ query_desc }}，您能给我推荐一些吗？"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "我推荐{{ hotel_formatted }}，您想预订吗？"
+      },
+      {
+        "role": "user",
+        "content": "{{ user_message }}"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我在找{{ query_desc }}，能帮我推荐几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您推荐{{ hotel_formatted }}，您需要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要{{ query_desc }}，麻烦您帮我找找看？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "给您介绍{{ hotel_formatted }}，您看需要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想要{{ query_desc }}，能不能帮我推荐几个呢？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "为您推荐{{ hotel_formatted }}，请问您要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我在寻找{{ query_desc }}，可以给我推荐一下吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "这边推荐{{ hotel_formatted }}给您，您有预订的意向吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要找{{ query_desc }}，麻烦您给我推荐几个好吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "向您推荐{{ hotel_formatted }}，请问您想预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我正在找{{ query_desc }}，能否帮我推荐一些？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "为您介绍{{ hotel_formatted }}，您考虑预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我希望找{{ query_desc }}，您能帮我介绍几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "给您推荐{{ hotel_formatted }}，您看要不要预订呢？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想寻找{{ query_desc }}，能麻烦您推荐一些吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "这里为您推荐{{ hotel_formatted }}，您是否需要预订呢？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要{{ query_desc }}，能帮忙推荐几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "这边给您推荐{{ hotel_formatted }}，您需要订吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ query_desc }}，劳烦您给我介绍几个行吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "这里给您介绍{{ hotel_formatted }}，您有预订的需要吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ]
+    ]
+  },
+  "train_departure_time": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找今天从{{ departure }}到{{ destination }}的火车。"
+      },
+      {
+        "role": "assistant",
+        "content": "好的！您希望几点出发？"
+      },
+      {
+        "role": "user",
+        "content": "我最早能在{{ earliest_departure_time }}出发。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }}，今天从{{ earliest_departure_time }}起出发。您还有其他要求吗？"
+      },
+      {
+        "role": "user",
+        "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要查一下今天从{{ departure }}去{{ destination }}的火车票。"
+        },
+        {
+          "role": "assistant",
+          "content": "没问题！请问您想要什么时间出发呢？"
+        },
+        {
+          "role": "user",
+          "content": "我最早可以{{ earliest_departure_time }}出发。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，都是今天{{ earliest_departure_time }}及以后发车的。请问您还有别的需求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查查今天从{{ departure }}到{{ destination }}的火车班次。"
+        },
+        {
+          "role": "assistant",
+          "content": "好的！请问您打算几点钟出发呢？"
+        },
+        {
+          "role": "user",
+          "content": "我最早可以在{{ earliest_departure_time }}启程。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，发车时间都在今天{{ earliest_departure_time }}或之后。请问您还有其他要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要查一下今天{{ departure }}到{{ destination }}的火车票信息。"
+        },
+        {
+          "role": "assistant",
+          "content": "明白了！请问您想几点钟出发呀？"
+        },
+        {
+          "role": "user",
+          "content": "我最早{{ earliest_departure_time }}可以动身。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，出发时间都不早于今天{{ earliest_departure_time }}哦。请问您还有别的要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找今天{{ departure }}出发到{{ destination }}的火车。"
+        },
+        {
+          "role": "assistant",
+          "content": "好的！请问您希望什么时候出发？"
+        },
+        {
+          "role": "user",
+          "content": "我最早能{{ earliest_departure_time }}动身。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，都是今天{{ earliest_departure_time }}及以后出发的。请问您还有其他需求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要找一下今天{{ departure }}到{{ destination }}的火车班次。"
+        },
+        {
+          "role": "assistant",
+          "content": "没问题！请问您想要几点启程呢？"
+        },
+        {
+          "role": "user",
+          "content": "我最早能够在{{ earliest_departure_time }}动身。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，发车都从今天{{ earliest_departure_time }}起哦。请问您还有没有其他需要呢？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询今天从{{ departure }}前往{{ destination }}的火车票。"
+        },
+        {
+          "role": "assistant",
+          "content": "好的！请问您期望几点出发呢？"
+        },
+        {
+          "role": "user",
+          "content": "我最早能够{{ earliest_departure_time }}出发。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，发车时间都不早于今天{{ earliest_departure_time }}。请问您还有没有别的需求？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要查询今天{{ departure }}到{{ destination }}的火车班次。"
+        },
+        {
+          "role": "assistant",
+          "content": "好的！请问您打算什么时候出发？"
+        },
+        {
+          "role": "user",
+          "content": "我最早{{ earliest_departure_time }}能够启程。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，出发都在今天{{ earliest_departure_time }}或之后哦。请问您还有其他需要吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查看今天{{ departure }}开往{{ destination }}的火车票。"
+        },
+        {
+          "role": "assistant",
+          "content": "明白了！请问您想在几点钟动身？"
+        },
+        {
+          "role": "user",
+          "content": "我最早可以{{ earliest_departure_time }}动身。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，启程时间都从今天{{ earliest_departure_time }}起呢。请问您还有没有其他要求？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要查一下今天{{ departure }}去{{ destination }}的火车。"
+        },
+        {
+          "role": "assistant",
+          "content": "好的！请问您想要什么时间动身呢？"
+        },
+        {
+          "role": "user",
+          "content": "我最早能够{{ earliest_departure_time }}启程。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，发车时间都是今天{{ earliest_departure_time }}及以后的。请问您还有其他要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要搜索今天{{ departure }}至{{ destination }}的火车班次。"
+        },
+        {
+          "role": "assistant",
+          "content": "明白了！请问您打算几点动身？"
+        },
+        {
+          "role": "user",
+          "content": "我最早{{ earliest_departure_time }}可以出发。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，出发时间都是今天{{ earliest_departure_time }}或之后的呢。请问您还有别的需求吗？"
+        },
+        {
+          "role": "user",
+          "content": "最晚哪班车可以让我在日落前到达{{ destination }}？"
+        }
+      ]
+    ]
+  },
+  "restaurants_opening_hours": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ area_adj }}地区的{{ food }}餐厅。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "我在{{ area }}找到了{{ num_restaurants }}家{{ food }}餐厅，您还有其他偏好来缩小范围吗？"
+      },
+      {
+        "role": "user",
+        "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ area_adj }}的{{ food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "在{{ area }}我为您找到了{{ num_restaurants }}家{{ food }}餐馆，请问您还有别的要求可以帮您进一步筛选吗？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜索{{ area_adj }}的{{ food }}饭店。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "在{{ area }}这边我帮您查到了{{ num_restaurants }}家{{ food }}饭店，请问您是否有其他条件需要帮您筛选一下？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查{{ area_adj }}的{{ food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ area }}这里我给您找到了{{ num_restaurants }}家{{ food }}餐馆，请问您有没有别的需求帮您再筛选筛选？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想寻找{{ area_adj }}那边的{{ food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "在{{ area }}我帮您查到{{ num_restaurants }}家{{ food }}餐厅，请问您还有没有其他要求可以帮您缩小一下范围？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找找{{ area_adj }}的{{ food }}饭馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ area }}那边我给您搜到了{{ num_restaurants }}家{{ food }}饭馆，请问您有没有其他偏好帮您进一步缩小选择范围？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询{{ area_adj }}位置的{{ food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我在{{ area }}帮您查到{{ num_restaurants }}家{{ food }}餐馆，请问您是否还有别的条件来帮您筛选呢？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜{{ area_adj }}那一带的{{ food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ area }}这边我帮您搜到{{ num_restaurants }}家{{ food }}餐馆，请问您还有没有别的条件帮您再筛一筛？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找一下{{ area_adj }}的{{ food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ area }}这里我为您找到{{ num_restaurants }}家{{ food }}餐厅，请问您有没有其他要求帮您再筛选一下？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查查{{ area_adj }}区域的{{ food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ area }}这块我给您查到{{ num_restaurants }}家{{ food }}餐厅，请问您还有其他需求可以帮您缩小范围吗？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜一下{{ area_adj }}那里的{{ food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "在{{ area }}我帮您搜到{{ num_restaurants }}家{{ food }}餐厅，请问您有没有别的偏好帮您筛选筛选？"
+        },
+        {
+          "role": "user",
+          "content": "其中哪些餐厅{{ weekday }}{{ time_specification }}？"
+        }
+      ]
+    ]
+  },
+  "train_departure_frequency": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ weekday }}从{{ departure }}到{{ destination }}的火车。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }}，{{ weekday }}出发。您有偏好的出发时间吗？"
+      },
+      {
+        "role": "user",
+        "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查一下{{ weekday }}从{{ departure }}去{{ destination }}的列车。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，都是{{ weekday }}发车的。请问您对出发时间有什么要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要看看{{ weekday }}从{{ departure }}到{{ destination }}的火车班次。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，这些都是{{ weekday }}出发的。请问您希望几点出发呢？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我需要查询{{ weekday }}从{{ departure }}开往{{ destination }}的火车。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，都在{{ weekday }}发车。您对启程时间有特别要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ weekday }}从{{ departure }}前往{{ destination }}的列车信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，这些车次都是{{ weekday }}出发的。请问您对出发时刻有偏好吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜索{{ weekday }}从{{ departure }}出发到{{ destination }}的火车票。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，全部是{{ weekday }}启程的。请问您想要什么时间段出发？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查{{ weekday }}从{{ departure }}去{{ destination }}的火车票。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，{{ weekday }}开行。您想在什么时间出发呢？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要查{{ weekday }}{{ departure }}到{{ destination }}的火车班次。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，{{ weekday }}发车。请问您对发车时间有要求吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查询{{ weekday }}{{ departure }}至{{ destination }}的列车。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，{{ weekday }}发出。您对出发时段有什么偏好吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想看一下{{ weekday }}{{ departure }}到{{ destination }}的火车票。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，{{ weekday }}开出。请问您希望什么时候出发？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我要查一下{{ weekday }}{{ departure }}去{{ destination }}的火车。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}，{{ weekday }}启程。您对出发时间有什么想法吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ query_interval_start }}到{{ query_interval_end }}之间，发车的平均间隔时间是多少？"
+        }
+      ]
+    ]
+  },
+  "hotel_to_restaurant_distance": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ hotel_area_adj }}地区的{{ hotel_pricerange }}酒店，您能给我推荐一些吗？"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "我推荐{{ hotel_name }}，这是一家位于{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，评价非常好。您想了解更多信息吗？"
+      },
+      {
+        "role": "user",
+        "content": "太好了，请帮我预订一间双人间，两位入住，从明天起住{{ num_nights }}晚。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "您的酒店已预订成功！还有什么可以帮您的吗？"
+      },
+      {
+        "role": "user",
+        "content": "您能推荐一些{{ restaurant_area_adj }}地区的{{ restaurant_food }}餐厅吗？"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ restaurant_name }}怎么样？这是一家位于{{ restaurant_address }}的{{ restaurant_pricerange }}{{ restaurant_food }}餐厅。您想了解更多详情吗？"
+      },
+      {
+        "role": "user",
+        "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}这边找{{ hotel_pricerange }}的酒店，您可以帮我推荐几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我向您推荐{{ hotel_name }}，这是一家坐落在{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，口碑特别好。您需要了解更详细的信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "非常好，麻烦您帮我订一个双人房，两个人入住，从明天开始住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订已经完成了！还有其他需要帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能给我推荐几家{{ restaurant_area_adj }}那边的{{ restaurant_food }}餐馆吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}怎么样呢？这是一家在{{ restaurant_address }}的{{ restaurant_pricerange }}{{ restaurant_food }}餐馆。您想了解更具体的信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找一家{{ hotel_pricerange }}的住处，您可以给我介绍几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您推荐{{ hotel_name }}吧，这是一家在{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，口碑相当不错。您要不要听听更多介绍？"
+        },
+        {
+          "role": "user",
+          "content": "很不错，麻烦您给我订一间双人房，两个人住，明天入住，一共住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的房间已经订好啦！还需要别的服务吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您再给我介绍几家{{ restaurant_area_adj }}的{{ restaurant_food }}餐厅好吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}如何呢？这家餐厅在{{ restaurant_address }}，是{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅。您想知道更多情况吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那边订{{ hotel_pricerange }}的酒店，您能帮我推荐几个选择吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我建议您考虑{{ hotel_name }}，这是{{ hotel_address }}那里的一家{{ stars_phrase }}{{ hotel_type }}，顾客评价特别棒。您要不要多了解一些？"
+        },
+        {
+          "role": "user",
+          "content": "听起来挺好的，麻烦您帮我预订双人房一间，两人入住，明天开始入住，要住{{ num_nights }}晚。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的预订已经办好了！还有别的需要帮忙的吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您帮我推荐一下{{ restaurant_area_adj }}区域的{{ restaurant_food }}餐馆吧？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您觉得怎样？这家在{{ restaurant_address }}，是一家{{ restaurant_pricerange }}的{{ restaurant_food }}餐馆。您想进一步了解吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找{{ hotel_area_adj }}那一带的{{ hotel_pricerange }}住宿，您能帮我介绍一下吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我向您推荐{{ hotel_name }}，这家{{ stars_phrase }}{{ hotel_type }}位于{{ hotel_address }}，客人反馈都很不错。您需要进一步的信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "不错呢，麻烦您帮我订一个双人间，两个人住，明天开始入住，住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的房间预订成功了！还需要其他帮助吗？"
+        },
+        {
+          "role": "user",
+          "content": "能否给我推荐几家{{ restaurant_area_adj }}那边的{{ restaurant_food }}饭馆？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您看如何？这家{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅在{{ restaurant_address }}。您想多了解一些吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}这块儿找{{ hotel_pricerange }}的酒店，您可以给我推荐几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您介绍{{ hotel_name }}吧，这家{{ stars_phrase }}{{ hotel_type }}在{{ hotel_address }}，客人评价都挺好的。您想要更详细的介绍吗？"
+        },
+        {
+          "role": "user",
+          "content": "挺好的，麻烦您帮我订个双人房，两个人住，明天开始住{{ num_nights }}晚。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好啦，您的酒店房间已经预订完成了！还需要我帮您办别的事吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您给我介绍一下{{ restaurant_area_adj }}那儿的{{ restaurant_food }}餐馆吧？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您觉得怎么样？这家是在{{ restaurant_address }}的{{ restaurant_pricerange }}{{ restaurant_food }}餐厅。您要不要多了解一些呢？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那片找一家{{ hotel_pricerange }}的酒店，您能给我推荐几个选项吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我建议您看看{{ hotel_name }}，这是一家在{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，顾客反响非常好。您想多了解一下吗？"
+        },
+        {
+          "role": "user",
+          "content": "听上去不错，麻烦您给我订一间双人房，两位客人，明天入住，要住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的酒店预订已经搞定了！还需要别的帮助吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您给我推荐几家{{ restaurant_area_adj }}那里的{{ restaurant_food }}餐厅吧？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您看怎样？这是一家{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅，地址在{{ restaurant_address }}。您想进一步了解吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}这一带找个{{ hotel_pricerange }}的住处，您能帮我介绍几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您推荐{{ hotel_name }}怎么样，这家{{ stars_phrase }}{{ hotel_type }}坐落在{{ hotel_address }}，口碑非常棒。您想不想多听听？"
+        },
+        {
+          "role": "user",
+          "content": "很好呀，麻烦您帮我预订双人间一间，两人入住，明天开始住，总共{{ num_nights }}晚。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好嘞，您的酒店预订已经搞定啦！还有其他需要我帮忙的吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您帮我介绍几家{{ restaurant_area_adj }}附近的{{ restaurant_food }}饭馆呗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您觉得如何？这家{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅开在{{ restaurant_address }}。您要多了解一点吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那块找{{ hotel_pricerange }}的住宿，您能帮我介绍一些吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您推荐{{ hotel_name }}吧，这家{{ stars_phrase }}{{ hotel_type }}开在{{ hotel_address }}，评价相当不错。您想不想多了解一些？"
+        },
+        {
+          "role": "user",
+          "content": "挺不错的，麻烦您帮我订一个双人间，两个人住，明天开始入住，一共{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的酒店预订已经完成啦！还有什么需要帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我介绍一些{{ restaurant_area_adj }}那边的{{ restaurant_food }}饭馆吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您看行吗？这家{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅在{{ restaurant_address }}那里。您想多知道一些详情吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那里找一家{{ hotel_pricerange }}的酒店，您能给我介绍几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您介绍一下{{ hotel_name }}吧，这是一家{{ stars_phrase }}{{ hotel_type }}，在{{ hotel_address }}那边，口碑特别棒。您要不要听听更多细节？"
+        },
+        {
+          "role": "user",
+          "content": "听起来很好，麻烦您帮我订个双人房，两个人住，从明天开始住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好啦，您的酒店已经订好了！还有别的需要帮您办的吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您给我介绍几家{{ restaurant_area_adj }}那一带的{{ restaurant_food }}饭馆好吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您看怎么样？这家{{ restaurant_pricerange }}的{{ restaurant_food }}餐厅就在{{ restaurant_address }}。您想再多了解一些吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那儿找{{ hotel_pricerange }}的酒店，您能帮我推荐几个吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我向您推荐{{ hotel_name }}，这家{{ stars_phrase }}{{ hotel_type }}开在{{ hotel_address }}，顾客评价都挺不错的。您要不要多了解一下？"
+        },
+        {
+          "role": "user",
+          "content": "很不错，麻烦您给我订双人房一间，两人住，明天起入住，住{{ num_nights }}个晚上。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "好的，您的酒店房间预订好了！还需要我帮您什么吗？"
+        },
+        {
+          "role": "user",
+          "content": "麻烦您帮我推荐一下{{ restaurant_area_adj }}那块的{{ restaurant_food }}饭馆呗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}您觉得怎样？这是{{ restaurant_address }}那里的一家{{ restaurant_pricerange }}{{ restaurant_food }}餐厅。您想多知道一些吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我计算一下从酒店到餐厅的距离（以米为单位）吗？"
+        }
+      ]
+    ]
+  },
+  "shortest_walking_path": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ hotel_area_adj }}地区的{{ hotel_pricerange }}酒店，您能给我推荐一些吗？"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ hotel_name }}怎么样？这是一家位于{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，评价非常好。您想预订吗？"
+      },
+      {
+        "role": "user",
+        "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "您的酒店已预订成功！还有什么可以帮您的吗？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找个{{ hotel_pricerange }}的住宿，您能帮我推荐几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}如何呢？这是一家在{{ hotel_address }}的{{ stars_phrase }}{{ hotel_type }}，口碑特别不错。您需要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订已经完成啦！还有别的需要帮您的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找个{{ hotel_pricerange }}的酒店，能不能给我推荐几个呢？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "我给您推荐{{ hotel_name }}吧？这是位于{{ hotel_address }}的一家{{ stars_phrase }}{{ hotel_type }}，评价挺好的。您要订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订好了！还需要我帮您做点什么吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找个{{ hotel_pricerange }}的地方住，能帮我介绍几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "要不考虑一下{{ hotel_name }}？这家{{ stars_phrase }}{{ hotel_type }}在{{ hotel_address }}，顾客反馈都很不错呢。您想订一下吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店订好啦！还有其他需要我帮忙的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找个{{ hotel_pricerange }}的住处，您可以给我推荐几个选择吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "给您推荐{{ hotel_name }}吧？这是{{ hotel_address }}那边的一家{{ stars_phrase }}{{ hotel_type }}，口碑相当不错哦。您看需要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订已经搞定了！还有别的可以帮您的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那边找{{ hotel_pricerange }}的酒店住，能麻烦您给我介绍几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}您觉得怎么样？这是{{ hotel_address }}的一家{{ stars_phrase }}{{ hotel_type }}，客人评价都特别棒。您要不要预订呢？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店已经预订成功啦！还有什么别的需要帮您的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找{{ hotel_pricerange }}的酒店，麻烦您帮我推荐几家好吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}您看行吗？这家{{ stars_phrase }}{{ hotel_type }}在{{ hotel_address }}，评价特别棒呢。您想不想预订一下？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店订好咯！还有没有其他需要我帮您的呀？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找个{{ hotel_pricerange }}的酒店住，能不能帮我推荐一下呢？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "给您推荐一下{{ hotel_name }}如何？这家{{ stars_phrase }}{{ hotel_type }}位于{{ hotel_address }}，顾客评价相当好哦。您需要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订完成啦！还有什么其他可以帮到您的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}那里找{{ hotel_pricerange }}的酒店，麻烦您给推荐几个呗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}您看合适吗？这是{{ hotel_address }}那儿的一家{{ stars_phrase }}{{ hotel_type }}，口碑非常棒呢。您考虑预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订已经办好啦！还有没有别的可以帮您的呢？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找{{ hotel_area_adj }}那边{{ hotel_pricerange }}的酒店，能麻烦您推荐几家吗？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}您觉得如何？这家{{ stars_phrase }}{{ hotel_type }}在{{ hotel_address }}，口碑特别好呢。您想不想订一下？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订好啦！还有其他能帮到您的吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想在{{ hotel_area_adj }}找{{ hotel_pricerange }}的住处，能不能给我推荐一些呢？"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ hotel_name }}您看怎么样？这家{{ stars_phrase }}{{ hotel_type }}在{{ hotel_address }}，客户反馈都很棒哦。您要预订吗？"
+        },
+        {
+          "role": "user",
+          "content": "太好了，我想预订从明天起住{{ num_nights }}晚的双人间。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "您的酒店预订成功啦！还有别的需要帮您的吗？"
+        }
+      ]
+    ]
+  },
+  "directional_relations": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "您好，有什么可以帮您的？"
+      },
+      {
+        "role": "user",
+        "content": "我想找{{ restaurant_area_adj }}地区的{{ restaurant_food }}餐厅。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "我在{{ restaurant_area_adj }}地区找到了{{ num_restaurants }}家{{ restaurant_food }}餐厅，您想按价位或其他偏好来缩小范围吗？"
+      },
+      {
+        "role": "user",
+        "content": "您能给我推荐一家吗？"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ restaurant_name }}是一家出色的{{ restaurant_pricerange }}{{ restaurant_food }}餐厅，位于{{ restaurant_address }}。您想预订今天的桌位吗？"
+      },
+      {
+        "role": "user",
+        "content": "好的，我想预订明天{{ booking_time }}两人的桌位。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "我已为您在{{ restaurant_name }}预订了明天{{ booking_time }}两人的桌位。还有什么可以帮您的吗？"
+      },
+      {
+        "role": "user",
+        "content": "谢谢。我想了解一下{{ attraction_name }}的信息。"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_attraction"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_attraction"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ attraction_name }}是一处位于{{ attraction_area_adj }}地区{{ attraction_address }}的{{ attraction_type }}。{{ attraction_fee_info }}您想了解更多信息吗？"
+      },
+      {
+        "role": "user",
+        "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找找{{ restaurant_area_adj }}那边的{{ restaurant_food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我在{{ restaurant_area_adj }}那边找到了{{ num_restaurants }}家{{ restaurant_food }}餐馆，您需要根据价格范围或者其他喜好来筛选一下吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家很不错的{{ restaurant_pricerange }}{{ restaurant_food }}餐馆，地址在{{ restaurant_address }}。您需要预订今天的座位吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两个人的座位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您在{{ restaurant_name }}订好了明天{{ booking_time }}两位的座位。还有别的需要帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想了解一下{{ attraction_name }}的相关信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是位于{{ attraction_area_adj }}地区{{ attraction_address }}的一个{{ attraction_type }}。{{ attraction_fee_info }}您还想知道更多详情吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ restaurant_area_adj }}附近的{{ restaurant_food }}饭店。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您查到了{{ restaurant_area_adj }}附近有{{ num_restaurants }}家{{ restaurant_food }}饭店，您要不要按消费档次或别的条件来筛选呢？"
+        },
+        {
+          "role": "user",
+          "content": "您可以帮我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家挺好的{{ restaurant_pricerange }}{{ restaurant_food }}饭店，在{{ restaurant_address }}这个位置。您要订今天的位子吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两个人的位子。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "已经帮您在{{ restaurant_name }}订好明天{{ booking_time }}两位的位子了。还需要我帮您什么吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想问问{{ attraction_name }}的相关情况。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}地区{{ attraction_address }}的一个{{ attraction_type }}。{{ attraction_fee_info }}您还想了解别的信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜索{{ restaurant_area_adj }}片区的{{ restaurant_food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我在{{ restaurant_area_adj }}片区搜到了{{ num_restaurants }}家{{ restaurant_food }}餐馆，您要按价钱档次或者其他喜好来筛一下吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我介绍一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家很棒的{{ restaurant_pricerange }}{{ restaurant_food }}餐馆，在{{ restaurant_address }}这里。您要预订今天的桌子吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两个人的桌子。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您把{{ restaurant_name }}明天{{ booking_time }}两位的桌子订好了。还有其他需要帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想咨询一下{{ attraction_name }}的相关信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}片区{{ attraction_address }}的一处{{ attraction_type }}。{{ attraction_fee_info }}您还想知道其他信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想看看{{ restaurant_area_adj }}那一带的{{ restaurant_food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您找到{{ restaurant_area_adj }}那一带有{{ num_restaurants }}家{{ restaurant_food }}餐厅，您想不想按价位或者别的喜好来缩小选择范围？"
+        },
+        {
+          "role": "user",
+          "content": "您能替我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家相当不错的{{ restaurant_pricerange }}{{ restaurant_food }}餐厅，就在{{ restaurant_address }}。您想不想预订今天的座位？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想预订明天{{ booking_time }}两人座位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您把{{ restaurant_name }}明天{{ booking_time }}两人座位预订好了。还有别的能为您效劳的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想打听一下{{ attraction_name }}的信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}那一带{{ attraction_address }}的一处{{ attraction_type }}。{{ attraction_fee_info }}您还想了解更多详情吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查查{{ restaurant_area_adj }}一带的{{ restaurant_food }}饭馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您在{{ restaurant_area_adj }}一带查到了{{ num_restaurants }}家{{ restaurant_food }}饭馆，您需不需要按消费水平或者其他偏好来筛选一下？"
+        },
+        {
+          "role": "user",
+          "content": "您能给我介绍一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家很优秀的{{ restaurant_pricerange }}{{ restaurant_food }}饭馆，坐落在{{ restaurant_address }}。您想不想订今天的位置？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两人的位置。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "已经为您在{{ restaurant_name }}订好明天{{ booking_time }}两人的位置了。还有什么需要我为您效劳的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想知道{{ attraction_name }}的相关情况。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}一带{{ attraction_address }}的一个{{ attraction_type }}。{{ attraction_fee_info }}您还想知道别的吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想寻找{{ restaurant_area_adj }}区域的{{ restaurant_food }}餐馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我在{{ restaurant_area_adj }}区域帮您找到了{{ num_restaurants }}家{{ restaurant_food }}餐馆，您要不要根据价格范围或者其他条件来缩小一下选择？"
+        },
+        {
+          "role": "user",
+          "content": "您可以为我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家很好的{{ restaurant_pricerange }}{{ restaurant_food }}餐馆，地点在{{ restaurant_address }}。您想订今天的座位吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想预订明天{{ booking_time }}两人的座位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您把{{ restaurant_name }}明天{{ booking_time }}两人的座位订好了。还有什么能帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想了解{{ attraction_name }}的相关资料。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}区域{{ attraction_address }}的一处{{ attraction_type }}。{{ attraction_fee_info }}您还想了解其他内容吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找找{{ restaurant_area_adj }}那边的{{ restaurant_food }}餐厅。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我在{{ restaurant_area_adj }}那边帮您找到了{{ num_restaurants }}家{{ restaurant_food }}餐厅，您需要按价格或者别的喜好来筛选一下吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家非常棒的{{ restaurant_pricerange }}{{ restaurant_food }}餐厅，地址在{{ restaurant_address }}。您想预订今天的座位吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想预订明天{{ booking_time }}两人的座位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您在{{ restaurant_name }}预订好了明天{{ booking_time }}两人的座位。还有别的需要帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想了解一下{{ attraction_name }}的信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是{{ attraction_area_adj }}那边{{ attraction_address }}的一处{{ attraction_type }}。{{ attraction_fee_info }}您还想了解更多信息吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想找{{ restaurant_area_adj }}地区的{{ restaurant_food }}饭店。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您在{{ restaurant_area_adj }}地区找到了{{ num_restaurants }}家{{ restaurant_food }}饭店，您要按价格或者其他偏好来筛选吗？"
+        },
+        {
+          "role": "user",
+          "content": "您能帮我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家非常出色的{{ restaurant_pricerange }}{{ restaurant_food }}饭店，位置在{{ restaurant_address }}。您想预订今天的位子吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想预订明天{{ booking_time }}两人的桌位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已经帮您在{{ restaurant_name }}预订好明天{{ booking_time }}两人的桌位了。还有什么可以为您效劳的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想了解一下{{ attraction_name }}的信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是位于{{ attraction_area_adj }}地区{{ attraction_address }}的一处{{ attraction_type }}。{{ attraction_fee_info }}您还想了解更多吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想搜一下{{ restaurant_area_adj }}地区的{{ restaurant_food }}饭馆。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您在{{ restaurant_area_adj }}地区搜到了{{ num_restaurants }}家{{ restaurant_food }}饭馆，您要不要按价钱或其他条件来缩小范围？"
+        },
+        {
+          "role": "user",
+          "content": "您能替我推荐一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家挺出色的{{ restaurant_pricerange }}{{ restaurant_food }}饭馆，坐落于{{ restaurant_address }}。您想订今天的桌位吗？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两人的桌位。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "我已帮您把{{ restaurant_name }}明天{{ booking_time }}两人的桌位订好了。还有什么能为您效劳的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想咨询{{ attraction_name }}的信息。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是一处{{ attraction_area_adj }}地区{{ attraction_address }}的{{ attraction_type }}。{{ attraction_fee_info }}您想了解更多详情吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "您好，有什么可以帮您的？"
+        },
+        {
+          "role": "user",
+          "content": "我想查找{{ restaurant_area_adj }}地带的{{ restaurant_food }}饭店。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "我帮您在{{ restaurant_area_adj }}地带查到了{{ num_restaurants }}家{{ restaurant_food }}饭店，您要不要根据价格档次或者别的条件来筛一下？"
+        },
+        {
+          "role": "user",
+          "content": "您能为我介绍一家吗？"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }}是一家相当优秀的{{ restaurant_pricerange }}{{ restaurant_food }}饭店，就在{{ restaurant_address }}这儿。您想不想订今天的位子？"
+        },
+        {
+          "role": "user",
+          "content": "好的，我想订明天{{ booking_time }}两个人的位子。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "已经为您把{{ restaurant_name }}明天{{ booking_time }}两个人的位子订好了。还有别的能帮您的吗？"
+        },
+        {
+          "role": "user",
+          "content": "谢谢。我想打听一下{{ attraction_name }}的相关资料。"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }}是一个位于{{ attraction_area_adj }}地带{{ attraction_address }}的{{ attraction_type }}。{{ attraction_fee_info }}您还想知道更多吗？"
+        },
+        {
+          "role": "user",
+          "content": "{{ attraction_name }}在{{ restaurant_name }}的{{ asked_direction }}吗？"
+        }
+      ]
+    ]
+  }
+}

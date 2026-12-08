@@ -20,7 +20,7 @@ DEFAULTS = {
     "k_minutes": 5.0,
     "k_meters": 500.0,
     "ppi": False,
-    "parser_annotations": "data/parser_validation.csv",
+    "parser_annotations": None,
     "output_csv": "data/evaluations/results.csv",
 }
 
@@ -80,9 +80,11 @@ def load_datasets(paths: list[str] | None) -> dict:
     return all_datasets
 
 
-def load_ppi_params(*, ppi: bool, parser_annotations: str) -> dict:
+def load_ppi_params(*, ppi: bool, parser_annotations: str | None) -> dict:
     if not ppi:
         return {}
+    if parser_annotations is None:
+        raise ValueError("--ppi requires --parser-annotations (path to the parser annotations CSV)")
     ppi_params = load_annotation_params(parser_annotations)
     if ppi_params:
         logger.info("PPI Measurement Error Correction Parameters")

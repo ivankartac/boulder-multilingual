@@ -149,7 +149,8 @@ def evaluate_restaurants_task(items: list[dict]) -> TaskResult:
             target = []
         if not isinstance(target, list):
             target = [target]
-        target_names = [x.get("name").lower() for x in target if isinstance(x, dict) and "name" in x]
+        target_names = [(x.get("name") if isinstance(x, dict) else x).lower() for x in target
+                        if isinstance(x, str) or (isinstance(x, dict) and "name" in x)]
 
         parsed_restaurants.append(parsed_answer)
         target_restaurants.append(target_names)

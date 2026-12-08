@@ -9,7 +9,12 @@
             9905
         ],
         "name": "abbey pool and astroturf pitch",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223902088",
         "postcode": "cb58nt",
         "pricerange": "?",
@@ -25,7 +30,12 @@
             9895
         ],
         "name": "adc theatre",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223300085",
         "postcode": "cb58as",
         "pricerange": "?",
@@ -41,7 +51,12 @@
             9796
         ],
         "name": "all saints church",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m., at other times the key can be borrowed from a nearby key holder.",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m., at other times the key can be borrowed from a nearby key holder.",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00, v jiných časech si lze klíč vypůjčit od nedalekého správce klíčů",
+            "es": "normalmente abre todos los días de 9:00 a 17:00, en otros horarios se puede pedir la llave a un custodio cercano",
+            "zh": "通常每天09:00–17:00开放，其他时间可向附近的钥匙保管人借取钥匙"
+        },
         "phone": "01223452587",
         "postcode": "cb58bs",
         "pricerange": "free",
@@ -57,7 +72,12 @@
             9460
         ],
         "name": "ballare",
-        "openhours": "it opens from 10:30 p.m. to 03:30 a.m on thursday, from 11:00 p.m. to 04:00 a.m. on friday, from 10:00 p.m. to 03:30 a.m. on saturday, and from 10:00 p.m. to 02:30 a.m. on monday",
+        "openhours": {
+            "en": "it opens from 10:30 p.m. to 03:30 a.m on thursday, from 11:00 p.m. to 04:00 a.m. on friday, from 10:00 p.m. to 03:30 a.m. on saturday, and from 10:00 p.m. to 02:30 a.m. on monday",
+            "cs": "otevřeno ve čtvrtek od 22:30 do 03:30, v pátek od 23:00 do 04:00, v sobotu od 22:00 do 03:30 a v pondělí od 22:00 do 02:30",
+            "es": "abre los jueves de 22:30 a 03:30, los viernes de 23:00 a 04:00, los sábados de 22:00 a 03:30 y los lunes de 22:00 a 02:30",
+            "zh": "周四22:30–03:30，周五23:00–04:00，周六22:00–03:30，周一22:00–02:30开放"
+        },
         "phone": "01223364222",
         "postcode": "cb23na",
         "pricerange": "moderate",
@@ -73,7 +93,12 @@
             9752
         ],
         "name": "broughton house gallery",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223314960",
         "postcode": "cb11ln",
         "pricerange": "free",
@@ -89,7 +114,12 @@
             5888
         ],
         "name": "byard art",
-        "openhours": "it opens from 09:30 a.m. to 5:30 p.m. from monday to saturday, and from 11:00 a.m. to 4:00 p.m. on sunday",
+        "openhours": {
+            "en": "it opens from 09:30 a.m. to 5:30 p.m. from monday to saturday, and from 11:00 a.m. to 4:00 p.m. on sunday",
+            "cs": "otevřeno od pondělí do soboty od 9:30 do 17:30 a v neděli od 11:00 do 16:00",
+            "es": "abre de lunes a sábado de 9:30 a 17:30 y los domingos de 11:00 a 16:00",
+            "zh": "周一至周六09:30–17:30开放，周日11:00–16:00开放"
+        },
         "phone": "01223464646",
         "postcode": "cb21sj",
         "pricerange": "free",
@@ -105,14 +135,19 @@
             11366
         ],
         "name": "cafe jello gallery",
-        "openhours": "it opens from 10:30 a.m. to 5:30 p.m. thursday to saturday",
+        "openhours": {
+            "en": "it opens from 10:30 a.m. to 5:30 p.m. thursday to saturday",
+            "cs": "otevřeno od čtvrtka do soboty od 10:30 do 17:30",
+            "es": "abre de jueves a sábado de 10:30 a 17:30",
+            "zh": "周四至周六10:30–17:30开放"
+        },
         "phone": "01223312112",
         "postcode": "cb30af",
         "pricerange": "free",
         "type": "museum"
     },
     {
-        "address": "the plough, green end, fen ditton,",
+        "address": "the plough, green end, fen ditton",
         "area": "east",
         "entrance fee": "?",
         "id": "8",
@@ -121,7 +156,12 @@
             10314
         ],
         "name": "camboats",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223902112",
         "postcode": "cb58sx",
         "pricerange": "?",
@@ -137,7 +177,12 @@
             10124
         ],
         "name": "cambridge and county folk museum",
-        "openhours": "it opens from monday to saturday, 10 a.m. to 5 p.m. while on sunday it opens from 2 p.m. to 5 p.m.",
+        "openhours": {
+            "en": "it opens from monday to saturday, 10 a.m. to 5 p.m. while on sunday it opens from 2 p.m. to 5 p.m.",
+            "cs": "otevřeno od pondělí do soboty od 10:00 do 17:00, v neděli od 14:00 do 17:00",
+            "es": "abre de lunes a sábado de 10:00 a 17:00 y los domingos de 14:00 a 17:00",
+            "zh": "周一至周六10:00–17:00开放，周日14:00–17:00开放"
+        },
         "phone": "01223355159",
         "postcode": "cb30aq",
         "pricerange": "moderate",
@@ -153,7 +198,12 @@
             9315
         ],
         "name": "cambridge arts theatre",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223503333",
         "postcode": "cb23pj",
         "pricerange": "?",
@@ -169,7 +219,12 @@
             9181
         ],
         "name": "cambridge artworks",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223902168",
         "postcode": "cb13ef",
         "pricerange": "free",
@@ -185,7 +240,12 @@
             8790
         ],
         "name": "cambridge book and print gallery",
-        "openhours": "it opens from 10:00 a.m. to 5:00 p.m. from tuesday to saturday",
+        "openhours": {
+            "en": "it opens from 10:00 a.m. to 5:00 p.m. from tuesday to saturday",
+            "cs": "otevřeno od úterý do soboty od 10:00 do 17:00",
+            "es": "abre de martes a sábado de 10:00 a 17:00",
+            "zh": "周二至周六10:00–17:00开放"
+        },
         "phone": "01223694264",
         "postcode": "cb39ey",
         "pricerange": "free",
@@ -201,7 +261,12 @@
             9605
         ],
         "name": "cambridge contemporary art",
-        "openhours": "it opens from 11:00 a.m. to 4:00 p.m. on sunday, and from 09:00 a.m. to 5:30 p.m. from monday to saturday",
+        "openhours": {
+            "en": "it opens from 11:00 a.m. to 4:00 p.m. on sunday, and from 09:00 a.m. to 5:30 p.m. from monday to saturday",
+            "cs": "otevřeno v neděli od 11:00 do 16:00 a od pondělí do soboty od 9:00 do 17:30",
+            "es": "abre los domingos de 11:00 a 16:00 y de lunes a sábado de 9:00 a 17:30",
+            "zh": "周日11:00–16:00开放，周一至周六09:00–17:30开放"
+        },
         "phone": "01223324222",
         "postcode": "cb21su",
         "pricerange": "free",
@@ -217,7 +282,12 @@
             10314
         ],
         "name": "cambridge museum of technology",
-        "openhours": "it opens on sunday from 2:00 p.m. to 5:00 p.m.",
+        "openhours": {
+            "en": "it opens on sunday from 2:00 p.m. to 5:00 p.m.",
+            "cs": "otevřeno v neděli od 14:00 do 17:00",
+            "es": "abre los domingos de 14:00 a 17:00",
+            "zh": "周日14:00–17:00开放"
+        },
         "phone": "01223368650",
         "postcode": "cb58ld",
         "pricerange": "expensive",
@@ -233,7 +303,12 @@
             8402
         ],
         "name": "cambridge university botanic gardens",
-        "openhours": "it opens from 10:00 a.m. to 6:00 p.m. from april to september, from 10:00 a.m. to 5:00 p.m. in february march and october, and from 10:00 a.m. to 4:00 p.m. from november to january",
+        "openhours": {
+            "en": "it opens from 10:00 a.m. to 6:00 p.m. from april to september, from 10:00 a.m. to 5:00 p.m. in february march and october, and from 10:00 a.m. to 4:00 p.m. from november to january",
+            "cs": "otevřeno od dubna do září od 10:00 do 18:00, v únoru, březnu a říjnu od 10:00 do 17:00 a od listopadu do ledna od 10:00 do 16:00",
+            "es": "abre de abril a septiembre de 10:00 a 18:00, en febrero, marzo y octubre de 10:00 a 17:00 y de noviembre a enero de 10:00 a 16:00",
+            "zh": "四月至九月10:00–18:00开放，二月、三月和十月10:00–17:00开放，十一月至一月10:00–16:00开放"
+        },
         "phone": "01223336265",
         "postcode": "cb21jf",
         "pricerange": "moderate",
@@ -249,7 +324,12 @@
             9461
         ],
         "name": "castle galleries",
-        "openhours": "it opens from 09:00 a.m. to 6:00 p.m. every day except wednesday when it opens from 09:00 a.m. to 8:00 p.m., and sunday when it opens from 11:00 a.m. to 5:00 p.m.",
+        "openhours": {
+            "en": "it opens from 09:00 a.m. to 6:00 p.m. every day except wednesday when it opens from 09:00 a.m. to 8:00 p.m., and sunday when it opens from 11:00 a.m. to 5:00 p.m.",
+            "cs": "otevřeno od 9:00 do 18:00 každý den kromě středy, kdy je otevřeno od 9:00 do 20:00, a neděle, kdy je otevřeno od 11:00 do 17:00",
+            "es": "abre de 9:00 a 18:00 todos los días excepto el miércoles, que abre de 9:00 a 20:00, y el domingo, que abre de 11:00 a 17:00",
+            "zh": "每天09:00–18:00开放，周三09:00–20:00，周日11:00–17:00"
+        },
         "phone": "01223307402",
         "postcode": "cb23bj",
         "pricerange": "free",
@@ -265,7 +345,12 @@
             7380
         ],
         "name": "cherry hinton hall and grounds",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223446104",
         "postcode": "cb18dw",
         "pricerange": "?",
@@ -281,7 +366,12 @@
             7380
         ],
         "name": "cherry hinton water play",
-        "openhours": "it opens from may to september",
+        "openhours": {
+            "en": "it opens from may to september",
+            "cs": "otevřeno od května do září",
+            "es": "abre de mayo a septiembre",
+            "zh": "五月至九月开放"
+        },
         "phone": "01223446100",
         "postcode": "cb18dw",
         "pricerange": "free",
@@ -297,7 +387,12 @@
             9634
         ],
         "name": "christ's college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223334900",
         "postcode": "cb23bu",
         "pricerange": "free",
@@ -313,7 +408,12 @@
             10360
         ],
         "name": "churchill college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223336233",
         "postcode": "cb30ds",
         "pricerange": "free",
@@ -329,7 +429,12 @@
             7833
         ],
         "name": "cineworld cinema",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "00872208000",
         "postcode": "cb17dy",
         "pricerange": "?",
@@ -345,7 +450,12 @@
             9468
         ],
         "name": "clare college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223333200",
         "postcode": "cb21tl",
         "pricerange": "moderate",
@@ -361,7 +471,12 @@
             9379
         ],
         "name": "clare hall",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223332360",
         "postcode": "cb39al",
         "pricerange": "free",
@@ -377,7 +492,12 @@
             8394
         ],
         "name": "club salsa",
-        "openhours": "it opens at the university social club from 9:30 p.m. to 11:30 p.m. on wednesday, and from 10:00 p.m. to 01:00 a.m. on friday",
+        "openhours": {
+            "en": "it opens at the university social club from 9:30 p.m. to 11:30 p.m. on wednesday, and from 10:00 p.m. to 01:00 a.m. on friday",
+            "cs": "otevřeno v univerzitním společenském klubu ve středu od 21:30 do 23:30 a v pátek od 22:00 do 01:00",
+            "es": "abre en el club social universitario los miércoles de 21:30 a 23:30 y los viernes de 22:00 a 01:00",
+            "zh": "周三在大学社交俱乐部21:30–23:30开放，周五22:00–01:00开放"
+        },
         "phone": "07782218745",
         "postcode": "cb12jb",
         "pricerange": "moderate",
@@ -393,7 +513,12 @@
             9245
         ],
         "name": "corpus christi",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223338000",
         "postcode": "cb21rh",
         "pricerange": "cheap",
@@ -409,7 +534,12 @@
             9082
         ],
         "name": "downing college",
-        "openhours": "it opens daily from 9 a.m. to 5 p.m. except during easter term",
+        "openhours": {
+            "en": "it opens daily from 9 a.m. to 5 p.m. except during easter term",
+            "cs": "otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "abre todos los días de 9:00 a 17:00 excepto durante el trimestre de Pascua",
+            "zh": "复活节学期外每天09:00–17:00开放"
+        },
         "phone": "01223334860",
         "postcode": "cb21dq",
         "pricerange": "free",
@@ -425,7 +555,12 @@
             9326
         ],
         "name": "emmanuel college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223334200",
         "postcode": "cb23ap",
         "pricerange": "free",
@@ -441,7 +576,12 @@
             10484
         ],
         "name": "funky fun house",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223304705",
         "postcode": "cb58hy",
         "pricerange": "?",
@@ -457,7 +597,12 @@
             7098
         ],
         "name": "gallery at twelve a high street",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223295264",
         "postcode": "cb15dh",
         "pricerange": "free",
@@ -473,7 +618,12 @@
             9580
         ],
         "name": "gonville and caius college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223332400",
         "postcode": "cb21ta",
         "pricerange": "free",
@@ -489,7 +639,12 @@
             9478
         ],
         "name": "great saint mary's church",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m.",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m.",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00",
+            "es": "normalmente abre todos los días de 9:00 a 17:00",
+            "zh": "通常每天09:00–17:00开放"
+        },
         "phone": "01223350914",
         "postcode": "cb23pq",
         "pricerange": "cheap",
@@ -505,7 +660,12 @@
             9570
         ],
         "name": "holy trinity church",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m.",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m.",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00",
+            "es": "normalmente abre todos los días de 9:00 a 17:00",
+            "zh": "通常每天09:00–17:00开放"
+        },
         "phone": "01223355397",
         "postcode": "cb23nz",
         "pricerange": "free",
@@ -521,7 +681,12 @@
             9006
         ],
         "name": "hughes hall",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223334898",
         "postcode": "cb12ew",
         "pricerange": "free",
@@ -537,7 +702,12 @@
             9968
         ],
         "name": "jesus college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223339485",
         "postcode": "cb58bl",
         "pricerange": "free",
@@ -553,7 +723,12 @@
             11186
         ],
         "name": "jesus green outdoor pool",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223302579",
         "postcode": "cb43px",
         "pricerange": "?",
@@ -569,7 +744,12 @@
             9395
         ],
         "name": "kambar",
-        "openhours": "it opens from 10:00 p.m. to 4:00 a.m. depending on whether there is an event on or not",
+        "openhours": {
+            "en": "it opens from 10:00 p.m. to 4:00 a.m. depending on whether there is an event on or not",
+            "cs": "otevřeno od 22:00 do 04:00 v závislosti na tom, zda se koná nějaká akce",
+            "es": "abre de 22:00 a 04:00 dependiendo de si hay un evento",
+            "zh": "视活动情况，22:00–04:00开放"
+        },
         "phone": "01223842725",
         "postcode": "cb23qb",
         "pricerange": "moderate",
@@ -585,7 +765,12 @@
             10306
         ],
         "name": "kettle's yard",
-        "openhours": "it opens from 11:30 a.m. to 5:00 p.m. tuesday to sunday",
+        "openhours": {
+            "en": "it opens from 11:30 a.m. to 5:00 p.m. tuesday to sunday",
+            "cs": "otevřeno od úterý do neděle od 11:30 do 17:00",
+            "es": "abre de martes a domingo de 11:30 a 17:00",
+            "zh": "周二至周日11:30–17:00开放"
+        },
         "phone": "01223748100",
         "postcode": "cb30aq",
         "pricerange": "free",
@@ -601,7 +786,12 @@
             9405
         ],
         "name": "king's college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223331100",
         "postcode": "cb21st",
         "pricerange": "free",
@@ -617,7 +807,12 @@
             12449
         ],
         "name": "kings hedges learner pool",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223353248",
         "postcode": "cb42xh",
         "pricerange": "?",
@@ -633,7 +828,12 @@
             8986
         ],
         "name": "little saint mary's church",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m.",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m.",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00",
+            "es": "normalmente abre todos los días de 9:00 a 17:00",
+            "zh": "通常每天09:00–17:00开放"
+        },
         "phone": "01223366202",
         "postcode": "cb21qy",
         "pricerange": "free",
@@ -649,7 +849,12 @@
             11377
         ],
         "name": "lynne strover gallery",
-        "openhours": "it opens from 10:00 a.m. to 5:00 p.m. thursday to saturday",
+        "openhours": {
+            "en": "it opens from 10:00 a.m. to 5:00 p.m. thursday to saturday",
+            "cs": "otevřeno od čtvrtka do soboty od 10:00 do 17:00",
+            "es": "abre de jueves a sábado de 10:00 a 17:00",
+            "zh": "周四至周六10:00–17:00开放"
+        },
         "phone": "01223295264",
         "postcode": "cb30aq",
         "pricerange": "free",
@@ -665,7 +870,12 @@
             10084
         ],
         "name": "magdalene college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223332138",
         "postcode": "cb30ag",
         "pricerange": "free",
@@ -681,7 +891,12 @@
             14186
         ],
         "name": "milton country park",
-        "openhours": "always",
+        "openhours": {
+            "en": "always",
+            "cs": "always",
+            "es": "always",
+            "zh": "always"
+        },
         "phone": "01223420060",
         "postcode": "cb46az",
         "pricerange": "free",
@@ -697,7 +912,12 @@
             9563
         ],
         "name": "mumford theatre",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "08451962320",
         "postcode": "cb11pt",
         "pricerange": "?",
@@ -713,7 +933,12 @@
             9513
         ],
         "name": "museum of archaelogy and anthropology",
-        "openhours": "it opens from 10:30 a.m. to 4:30 p.m. tuesday to saturday",
+        "openhours": {
+            "en": "it opens from 10:30 a.m. to 4:30 p.m. tuesday to saturday",
+            "cs": "otevřeno od úterý do soboty od 10:30 do 16:30",
+            "es": "abre de martes a sábado de 10:30 a 16:30",
+            "zh": "周二至周六10:30–16:30开放"
+        },
         "phone": "01223333516",
         "postcode": "cb23dz",
         "pricerange": "free",
@@ -729,7 +954,12 @@
             10025
         ],
         "name": "museum of classical archaeology",
-        "openhours": "it opens from 10:00 a.m. to 5:00 p.m. monday to friday",
+        "openhours": {
+            "en": "it opens from 10:00 a.m. to 5:00 p.m. monday to friday",
+            "cs": "otevřeno od pondělí do pátku od 10:00 do 17:00",
+            "es": "abre de lunes a viernes de 10:00 a 17:00",
+            "zh": "周一至周五10:00–17:00开放"
+        },
         "phone": "01223335153",
         "postcode": "cb39da",
         "pricerange": "free",
@@ -745,7 +975,12 @@
             7781
         ],
         "name": "nusha",
-        "openhours": "it opens from 5:00 p.m. to 01:30 a.m. on tuesday, friday and saturday, and from 5:00 p.m. to midnight on monday, wednesday, thursday and sunday.",
+        "openhours": {
+            "en": "it opens from 5:00 p.m. to 01:30 a.m. on tuesday, friday and saturday, and from 5:00 p.m. to midnight on monday, wednesday, thursday and sunday.",
+            "cs": "otevřeno v úterý, pátek a sobotu od 17:00 do 01:30 a v pondělí, středu, čtvrtek a neděli od 17:00 do půlnoci",
+            "es": "abre los martes, viernes y sábados de 17:00 a 01:30 y los lunes, miércoles, jueves y domingos de 17:00 a medianoche",
+            "zh": "周二、周五和周六17:00–01:30开放，周一、周三、周四和周日17:00–午夜开放"
+        },
         "phone": "01223902158",
         "postcode": "cb17dy",
         "pricerange": "?",
@@ -761,7 +996,12 @@
             9514
         ],
         "name": "old schools",
-        "openhours": "it opens normally daily from 08:00 a.m. to 5:45 p.m.",
+        "openhours": {
+            "en": "it opens normally daily from 08:00 a.m. to 5:45 p.m.",
+            "cs": "běžně otevřeno denně od 8:00 do 17:45",
+            "es": "normalmente abre todos los días de 8:00 a 17:45",
+            "zh": "通常每天08:00–17:45开放"
+        },
         "phone": "01223332320",
         "postcode": "cb21tt",
         "pricerange": "free",
@@ -777,7 +1017,12 @@
             9071
         ],
         "name": "parkside pools",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223446100",
         "postcode": "cb11ly",
         "pricerange": "?",
@@ -793,7 +1038,12 @@
             9219
         ],
         "name": "pembroke college",
-        "openhours": "any time except may and june",
+        "openhours": {
+            "en": "any time except may and june",
+            "cs": "kdykoliv kromě května a června",
+            "es": "en cualquier momento excepto mayo y junio",
+            "zh": "除五月和六月外随时开放"
+        },
         "phone": "01223338100",
         "postcode": "cb21rf",
         "pricerange": "free",
@@ -809,7 +1059,12 @@
             12079
         ],
         "name": "people's portraits exhibition at girton college",
-        "openhours": "it opens from 2:00 p.m. to 4:00 p.m. daily from february to july",
+        "openhours": {
+            "en": "it opens from 2:00 p.m. to 4:00 p.m. daily from february to july",
+            "cs": "otevřeno denně od února do července od 14:00 do 16:00",
+            "es": "abre todos los días de febrero a julio de 14:00 a 16:00",
+            "zh": "二月至七月每天14:00–16:00开放"
+        },
         "phone": "01223338901",
         "postcode": "cb3ojg",
         "pricerange": "free",
@@ -825,7 +1080,12 @@
             9315
         ],
         "name": "primavera",
-        "openhours": "it opens from 11:00 a.m. to 4:30 p.m. on sunday, from 10:00 a.m. to 5:00 p.m. from monday to friday, and from 10:00 a.m. to 5:30 p.m. on saturday",
+        "openhours": {
+            "en": "it opens from 11:00 a.m. to 4:30 p.m. on sunday, from 10:00 a.m. to 5:00 p.m. from monday to friday, and from 10:00 a.m. to 5:30 p.m. on saturday",
+            "cs": "otevřeno v neděli od 11:00 do 16:30, od pondělí do pátku od 10:00 do 17:00 a v sobotu od 10:00 do 17:30",
+            "es": "abre los domingos de 11:00 a 16:30, de lunes a viernes de 10:00 a 17:00 y los sábados de 10:00 a 17:30",
+            "zh": "周日11:00–16:30开放，周一至周五10:00–17:00开放，周六10:00–17:30开放"
+        },
         "phone": "01223357708",
         "postcode": "cb21sj",
         "pricerange": "free",
@@ -841,7 +1101,12 @@
             9129
         ],
         "name": "queens' college",
-        "openhours": "monday to sunday 10 a.m. to 4:30 p.m.",
+        "openhours": {
+            "en": "monday to sunday 10 a.m. to 4:30 p.m.",
+            "cs": "od pondělí do neděle od 10:00 do 16:30",
+            "es": "de lunes a domingo de 10:00 a 16:30",
+            "zh": "周一至周日10:00–16:30开放"
+        },
         "phone": "01223335511",
         "postcode": "cb39et",
         "pricerange": "moderate",
@@ -857,7 +1122,12 @@
             9687
         ],
         "name": "regency gallery",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223365454",
         "postcode": "cb11er",
         "pricerange": "free",
@@ -873,7 +1143,12 @@
             12206
         ],
         "name": "riverboat georgina",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223902091",
         "postcode": "cb43ax",
         "pricerange": "?",
@@ -889,7 +1164,12 @@
             9563
         ],
         "name": "ruskin gallery",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01245493131",
         "postcode": "cb11pt",
         "pricerange": "free",
@@ -905,7 +1185,12 @@
             9882
         ],
         "name": "saint barnabas press gallery",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223902116",
         "postcode": "cb13ew",
         "pricerange": "free",
@@ -921,7 +1206,12 @@
             9244
         ],
         "name": "saint catharine's college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223338300",
         "postcode": "cb21rl",
         "pricerange": "free",
@@ -937,7 +1227,12 @@
             9906
         ],
         "name": "saint john's college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223338600",
         "postcode": "cb21tp",
         "pricerange": "moderate",
@@ -953,7 +1248,12 @@
             8714
         ],
         "name": "scott polar museum",
-        "openhours": "it opens from 10:00 a.m. to 4:00 p.m. from tuesday to saturday",
+        "openhours": {
+            "en": "it opens from 10:00 a.m. to 4:00 p.m. from tuesday to saturday",
+            "cs": "otevřeno od úterý do soboty od 10:00 do 16:00",
+            "es": "abre de martes a sábado de 10:00 a 16:00",
+            "zh": "周二至周六10:00–16:00开放"
+        },
         "phone": "01223336540",
         "postcode": "cb21er",
         "pricerange": "free",
@@ -969,14 +1269,19 @@
             9038
         ],
         "name": "scudamores punting co",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223359750",
         "postcode": "cb21rs",
         "pricerange": "?",
         "type": "boat"
     },
     {
-        "address": "fen causeway, newnham road,",
+        "address": "fen causeway, newnham road",
         "area": "south",
         "entrance fee": "free",
         "id": "62",
@@ -985,7 +1290,12 @@
             6347
         ],
         "name": "sheep's green and lammas land park fen causeway",
-        "openhours": "it is open from may to sept",
+        "openhours": {
+            "en": "it is open from may to sept",
+            "cs": "otevřeno od května do září",
+            "es": "abre de mayo a septiembre",
+            "zh": "五月至九月开放"
+        },
         "phone": "01223302580",
         "postcode": "cb22ad",
         "pricerange": "free",
@@ -1001,7 +1311,12 @@
             9758
         ],
         "name": "sidney sussex college",
-        "openhours": "it opens daily from 9 a.m. to 5 p.m. except during easter term",
+        "openhours": {
+            "en": "it opens daily from 9 a.m. to 5 p.m. except during easter term",
+            "cs": "otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "abre todos los días de 9:00 a 17:00 excepto durante el trimestre de Pascua",
+            "zh": "复活节学期外每天09:00–17:00开放"
+        },
         "phone": "01223338800",
         "postcode": "cb23hu",
         "pricerange": "free",
@@ -1017,7 +1332,12 @@
             9360
         ],
         "name": "soul tree nightclub",
-        "openhours": "it opens from 9:30 p.m. to 02:00 a.m. from sunday to tuesday, from 9:00 p.m. to 02:00 a.m. on wednesday, and from 9:00 p.m. to 02:30 a.m. from thursday to saturday",
+        "openhours": {
+            "en": "it opens from 9:30 p.m. to 02:00 a.m. from sunday to tuesday, from 9:00 p.m. to 02:00 a.m. on wednesday, and from 9:00 p.m. to 02:30 a.m. from thursday to saturday",
+            "cs": "otevřeno od neděle do úterý od 21:30 do 02:00, ve středu od 21:00 do 02:00 a od čtvrtka do soboty od 21:00 do 02:30",
+            "es": "abre de domingo a martes de 21:30 a 02:00, los miércoles de 21:00 a 02:00 y de jueves a sábado de 21:00 a 02:30",
+            "zh": "周日至周二21:30–02:00开放，周三21:00–02:00开放，周四至周六21:00–02:30开放"
+        },
         "phone": "01223477900",
         "postcode": "cb23qf",
         "pricerange": "cheap",
@@ -1033,7 +1353,12 @@
             7340
         ],
         "name": "tenpin",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "08715501010",
         "postcode": "cb17dy",
         "pricerange": "?",
@@ -1049,7 +1374,12 @@
             9408
         ],
         "name": "the cambridge corn exchange",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223357851",
         "postcode": "cb23qe",
         "pricerange": "?",
@@ -1065,7 +1395,12 @@
             10255
         ],
         "name": "the cambridge punter",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "07807718591",
         "postcode": "cb41as",
         "pricerange": "?",
@@ -1081,7 +1416,12 @@
             7455
         ],
         "name": "the cherry hinton village centre",
-        "openhours": "it opens from 09:00 a.m. to 8:00 p.m. on sunday, and from 09:00 a.m. to 10:00 p.m. from monday to saturday",
+        "openhours": {
+            "en": "it opens from 09:00 a.m. to 8:00 p.m. on sunday, and from 09:00 a.m. to 10:00 p.m. from monday to saturday",
+            "cs": "otevřeno v neděli od 9:00 do 20:00 a od pondělí do soboty od 9:00 do 22:00",
+            "es": "abre los domingos de 9:00 a 20:00 y de lunes a sábado de 9:00 a 22:00",
+            "zh": "周日09:00–20:00开放，周一至周六09:00–22:00开放"
+        },
         "phone": "01223576412",
         "postcode": "cb19ej",
         "pricerange": "?",
@@ -1097,7 +1437,12 @@
             9611
         ],
         "name": "the fez club",
-        "openhours": "it opens on monday from 9 p.m. to 2 a.m.. it is closed on tuesday. from wednesday to saturday it opens from 9 p.m. to 2 a.m. and it is closed on sunday",
+        "openhours": {
+            "en": "it opens on monday from 9 p.m. to 2 a.m.. it is closed on tuesday. from wednesday to saturday it opens from 9 p.m. to 2 a.m. and it is closed on sunday",
+            "cs": "otevřeno v pondělí od 21:00 do 02:00, v úterý zavřeno, od středy do soboty otevřeno od 21:00 do 02:00 a v neděli zavřeno",
+            "es": "abre los lunes de 21:00 a 02:00, los martes está cerrado, de miércoles a sábado abre de 21:00 a 02:00 y los domingos está cerrado",
+            "zh": "周一21:00–02:00开放，周二休息，周三至周六21:00–02:00开放，周日休息"
+        },
         "phone": "01223519224",
         "postcode": "cb23hx",
         "pricerange": "moderate",
@@ -1113,7 +1458,12 @@
             8768
         ],
         "name": "the fitzwilliam museum",
-        "openhours": "from tuesday to saturday it opens from 10 a.m. to 5 p.m. while on sunday, monday and bank holidays it opens from 12 to 5 p.m.",
+        "openhours": {
+            "en": "from tuesday to saturday it opens from 10 a.m. to 5 p.m. while on sunday, monday and bank holidays it opens from 12 to 5 p.m.",
+            "cs": "od úterý do soboty otevřeno od 10:00 do 17:00, zatímco v neděli, pondělí a o státních svátcích otevřeno od 12:00 do 17:00",
+            "es": "de martes a sábado abre de 10:00 a 17:00, mientras que los domingos, lunes y festivos abre de 12:00 a 17:00",
+            "zh": "周二至周六10:00–17:00开放，周日、周一及公共假日12:00–17:00开放"
+        },
         "phone": "01223332900",
         "postcode": "cb21rb",
         "pricerange": "free",
@@ -1129,7 +1479,12 @@
             7855
         ],
         "name": "the junction",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223511511",
         "postcode": "cb17gx",
         "pricerange": "?",
@@ -1145,7 +1500,12 @@
             9456
         ],
         "name": "the man on the moon",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "01223474144",
         "postcode": "cb12lf",
         "pricerange": "?",
@@ -1161,7 +1521,12 @@
             5888
         ],
         "name": "the place",
-        "openhours": "it opens from 10:30 p.m. to 03:30 a.m. on tuesday, from 10:00 p.m. to 02:30 a.m. on thursday, from 10:00 p.m. to 04:00 a.m. on friday and saturday, and from 10:00 p.m. to 02:00 a.m. on sunday",
+        "openhours": {
+            "en": "it opens from 10:30 p.m. to 03:30 a.m. on tuesday, from 10:00 p.m. to 02:30 a.m. on thursday, from 10:00 p.m. to 04:00 a.m. on friday and saturday, and from 10:00 p.m. to 02:00 a.m. on sunday",
+            "cs": "otevřeno v úterý od 22:30 do 03:30, ve čtvrtek od 22:00 do 02:30, v pátek a sobotu od 22:00 do 04:00 a v neděli od 22:00 do 02:00",
+            "es": "abre los martes de 22:30 a 03:30, los jueves de 22:00 a 02:30, los viernes y sábados de 22:00 a 04:00 y los domingos de 22:00 a 02:00",
+            "zh": "周二22:30–03:30，周四22:00–02:30，周五和周六22:00–04:00，周日22:00–02:00开放"
+        },
         "phone": "01223324600",
         "postcode": "cb23hg",
         "pricerange": "moderate",
@@ -1177,7 +1542,12 @@
             9715
         ],
         "name": "trinity college",
-        "openhours": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+        "openhours": {
+            "en": "it opens normally daily from 9 a.m. to 5 p.m. except easter term",
+            "cs": "běžně otevřeno denně od 9:00 do 17:00 kromě letního semestru",
+            "es": "normalmente abre todos los días de 9:00 a 17:00 excepto el trimestre de Pascua",
+            "zh": "复活节学期外通常每天09:00–17:00开放"
+        },
         "phone": "01223338400",
         "postcode": "cb21tq",
         "pricerange": "cheap",
@@ -1193,7 +1563,12 @@
             9563
         ],
         "name": "vue cinema",
-        "openhours": "?",
+        "openhours": {
+            "en": "?",
+            "cs": "?",
+            "es": "?",
+            "zh": "?"
+        },
         "phone": "08712240240",
         "postcode": "cb11ps",
         "pricerange": "?",
@@ -1209,7 +1584,12 @@
             0
         ],
         "name": "wandlebury country park",
-        "openhours": "always",
+        "openhours": {
+            "en": "always",
+            "cs": "always",
+            "es": "always",
+            "zh": "always"
+        },
         "phone": "01223243830",
         "postcode": "cb223ae",
         "pricerange": "free",
@@ -1225,7 +1605,12 @@
             14923
         ],
         "name": "whale of a time",
-        "openhours": "it opens from 09:30 a.m. to 6:00 p.m. daily",
+        "openhours": {
+            "en": "it opens from 09:30 a.m. to 6:00 p.m. daily",
+            "cs": "otevřeno denně od 9:30 do 18:00",
+            "es": "abre todos los días de 9:30 a 18:00",
+            "zh": "每天09:30–18:00开放"
+        },
         "phone": "01954781018",
         "postcode": "cb238el",
         "pricerange": "?",
@@ -1241,7 +1626,12 @@
             9275
         ],
         "name": "whipple museum of the history of science",
-        "openhours": "it opens from 12:30 p.m. to 4:30 p.m. from monday to friday",
+        "openhours": {
+            "en": "it opens from 12:30 p.m. to 4:30 p.m. from monday to friday",
+            "cs": "otevřeno od pondělí do pátku od 12:30 do 16:30",
+            "es": "abre de lunes a viernes de 12:30 a 16:30",
+            "zh": "周一至周五12:30–16:30开放"
+        },
         "phone": "01223330906",
         "postcode": "cb23rh",
         "pricerange": "free",
@@ -1257,7 +1647,12 @@
             8952
         ],
         "name": "williams art and antiques",
-        "openhours": "it opens from 11:00 a.m. to 6:00 p.m. from tuesday to friday, from 11:00 a.m. to 5:00 p.m. on saturday and sunday, and it is closed on monday",
+        "openhours": {
+            "en": "it opens from 11:00 a.m. to 6:00 p.m. from tuesday to friday, from 11:00 a.m. to 5:00 p.m. on saturday and sunday, and it is closed on monday",
+            "cs": "otevřeno od úterý do pátku od 11:00 do 18:00, v sobotu a neděli od 11:00 do 17:00 a v pondělí zavřeno",
+            "es": "abre de martes a viernes de 11:00 a 18:00, los sábados y domingos de 11:00 a 17:00 y los lunes está cerrado",
+            "zh": "周二至周五11:00–18:00开放，周六和周日11:00–17:00开放，周一休息"
+        },
         "phone": "01223311687",
         "postcode": "cb12lj",
         "pricerange": "free",

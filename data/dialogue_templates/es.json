@@ -1,0 +1,3334 @@
+{
+  "train_ticket_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco un tren de {{ departure }} a {{ destination }} el {{ weekday }} que salga entre las {{ start_time }} y las {{ end_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "Hay un tren que sale a las {{ leave_at }}. ¿Le viene bien?"
+      },
+      {
+        "role": "user",
+        "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito un tren desde {{ departure }} hasta {{ destination }} para el {{ weekday }} que parta entre las {{ start_time }} y las {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo un tren que parte a las {{ leave_at }}. ¿Le sirve ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quiero encontrar un tren que vaya de {{ departure }} hacia {{ destination }} el día {{ weekday }}, con salida entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo disponible un tren con salida a las {{ leave_at }}. ¿Le parece conveniente?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito conseguir un tren que vaya desde {{ departure }} a {{ destination }} para el {{ weekday }}, con horario de salida entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Encontré un tren que parte a las {{ leave_at }}. ¿Le va bien ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un tren que salga de {{ departure }} con destino a {{ destination }} el {{ weekday }}, entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo uno que parte a las {{ leave_at }}. ¿Le funciona ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Requiero un tren desde {{ departure }} hacia {{ destination }} el {{ weekday }}, que parta entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Dispongo de un tren con salida a las {{ leave_at }}. ¿Le conviene ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera un tren que vaya de {{ departure }} a {{ destination }} el {{ weekday }}, saliendo entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Hay disponible un tren que parte a las {{ leave_at }}. ¿Le sirve?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Me gustaría encontrar un tren desde {{ departure }} hasta {{ destination }} para el {{ weekday }}, partiendo entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo disponible un tren que sale a las {{ leave_at }}. ¿Le interesa ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito localizar un tren que salga desde {{ departure }} rumbo a {{ destination }} el {{ weekday }}, con salida entre las {{ start_time }} y las {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Dispongo de un tren que parte a las {{ leave_at }}. ¿Le acomoda ese horario?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un tren que vaya de {{ departure }} hasta {{ destination }} el {{ weekday }}, que salga entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo un tren disponible que sale a las {{ leave_at }}. ¿Le resulta bien?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera conseguir un tren que vaya desde {{ departure }} hasta {{ destination }} el día {{ weekday }}, con horario de partida entre {{ start_time }} y {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Hay un tren disponible con salida a las {{ leave_at }}. ¿Le parece adecuado?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcularme primero el precio total? Sería para {{ num_people }} personas.{{ person_string }} ¿Cuánto costaría?"
+        }
+      ]
+    ]
+  },
+  "accommodation_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco {{ query_desc }}. ¿Podría recomendarme algo?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "Le recomiendo {{ hotel_formatted }}. ¿Le gustaría reservarlo?"
+      },
+      {
+        "role": "user",
+        "content": "{{ user_message }}"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando {{ query_desc }}. ¿Podría sugerirme alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_formatted }}. ¿Desearía hacer una reserva?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito {{ query_desc }}. ¿Tiene alguna recomendación para mí?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le aconsejo {{ hotel_formatted }}. ¿Quisiera proceder con la reservación?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Ando buscando {{ query_desc }}. ¿Me podría dar alguna sugerencia?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le propongo {{ hotel_formatted }}. ¿Desea que se lo reserve?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy en búsqueda de {{ query_desc }}. ¿Me puede recomendar algo?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugeriría {{ hotel_formatted }}. ¿Le gustaría hacer la reserva?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Requiero {{ query_desc }}. ¿Tiene alguna opción para mí?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le ofrezco {{ hotel_formatted }}. ¿Quisiera reservar?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quiero encontrar {{ query_desc }}. ¿Me podría recomendar algo?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le puedo recomendar {{ hotel_formatted }}. ¿Le interesaría hacer una reserva?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Me interesa {{ query_desc }}. ¿Tendría alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le propondría {{ hotel_formatted }}. ¿Desearía proceder con su reserva?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Tengo interés en {{ query_desc }}. ¿Puede darme alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_formatted }}. ¿Quisiera hacer una reservación?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito {{ query_desc }}. ¿Me puede sugerir algo?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le aconsejo {{ hotel_formatted }}. ¿Desea reservarlo?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera {{ query_desc }}. ¿Me ayudaría con alguna sugerencia?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le recomendaría {{ hotel_formatted }}. ¿Le agradaría concretar la reserva?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ]
+    ]
+  },
+  "train_departure_time": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco un tren de {{ departure }} a {{ destination }} para hoy."
+      },
+      {
+        "role": "assistant",
+        "content": "¡Claro! ¿A qué hora le gustaría salir?"
+      },
+      {
+        "role": "user",
+        "content": "Lo más pronto que puedo salir es a las {{ earliest_departure_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }} con salida hoy de las {{ earliest_departure_time }} en adelante. ¿Tiene algún otro requisito?"
+      },
+      {
+        "role": "user",
+        "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito un tren que vaya desde {{ departure }} hasta {{ destination }} para el día de hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Por supuesto! ¿A qué hora preferiría partir?"
+        },
+        {
+          "role": "user",
+          "content": "La hora más temprana a la que puedo partir es a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con horario de salida hoy a partir de las {{ earliest_departure_time }}. ¿Tiene alguna otra preferencia?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera encontrar un tren desde {{ departure }} hacia {{ destination }} para el día de hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Perfecto! ¿Cuál sería su hora de salida preferida?"
+        },
+        {
+          "role": "user",
+          "content": "La hora más temprana en que puedo partir sería a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida hoy a las {{ earliest_departure_time }} o más tarde. ¿Desea especificar algún otro detalle?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito localizar un tren que vaya de {{ departure }} a {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Con gusto! ¿Qué hora de partida preferiría?"
+        },
+        {
+          "role": "user",
+          "content": "La hora más temprana posible para mí sería a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida hoy a partir de las {{ earliest_departure_time }}. ¿Necesita algo más específico?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un tren desde {{ departure }} hacia {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Entendido! ¿A qué hora desearía partir?"
+        },
+        {
+          "role": "user",
+          "content": "Lo más temprano que puedo partir es a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida hoy desde las {{ earliest_departure_time }}. ¿Alguna otra preferencia que deba considerar?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Requiero un tren que salga de {{ departure }} con destino a {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Perfecto! ¿Cuál sería su hora de salida deseada?"
+        },
+        {
+          "role": "user",
+          "content": "El horario más temprano disponible para mí es a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida hoy no antes de las {{ earliest_departure_time }}. ¿Desea indicar algún otro requerimiento?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito conseguir un tren desde {{ departure }} rumbo a {{ destination }} para el día de hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Por supuesto! ¿Qué hora de partida le convendría?"
+        },
+        {
+          "role": "user",
+          "content": "No puedo salir antes de las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida hoy de las {{ earliest_departure_time }} en adelante. ¿Tiene alguna otra necesidad?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy en busca de un tren que vaya de {{ departure }} a {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Entendido! ¿Cuál sería la hora de salida que prefiere?"
+        },
+        {
+          "role": "user",
+          "content": "El horario más temprano en que puedo partir es a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida hoy a las {{ earliest_departure_time }} o más tarde. ¿Hay algún otro requisito que deba tomar en cuenta?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito un tren que vaya desde {{ departure }} hasta {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Por supuesto! ¿Cuál sería su hora de partida preferida?"
+        },
+        {
+          "role": "user",
+          "content": "La hora más temprana a la que puedo salir es a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida hoy a partir de las {{ earliest_departure_time }}. ¿Alguna otra necesidad que deba considerar?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera un tren que salga de {{ departure }} con destino a {{ destination }} para hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Perfecto! ¿Qué hora de salida preferiría?"
+        },
+        {
+          "role": "user",
+          "content": "La hora más temprana para mí sería a las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida hoy desde las {{ earliest_departure_time }}. ¿Alguna otra preferencia?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar un tren desde {{ departure }} hacia {{ destination }} para el día de hoy."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Con mucho gusto! ¿Cuál sería su hora de partida ideal?"
+        },
+        {
+          "role": "user",
+          "content": "Solo puedo salir a partir de las {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida hoy no antes de las {{ earliest_departure_time }}. ¿Alguna otra condición que necesite?"
+        },
+        {
+          "role": "user",
+          "content": "¿A qué hora es el último tren que me llevaría a {{ destination }} antes del atardecer?"
+        }
+      ]
+    ]
+  },
+  "restaurants_opening_hours": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco restaurantes de {{ food }} en la zona {{ area_adj }} de la ciudad."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "He encontrado {{ num_restaurants }} restaurantes de {{ food }} en la zona {{ area }}. ¿Tiene alguna otra preferencia para acotar la búsqueda?"
+      },
+      {
+        "role": "user",
+        "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando lugares de {{ food }} en la zona {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Localicé {{ num_restaurants }} lugares de {{ food }} en la zona {{ area }}. ¿Desea especificar algún otro criterio para reducir las opciones?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar sitios de {{ food }} en la parte {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo {{ num_restaurants }} sitios de {{ food }} disponibles en la parte {{ area }}. ¿Le gustaría añadir algún filtro adicional para reducir los resultados?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera encontrar sitios de {{ food }} en la zona {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Encontré {{ num_restaurants }} sitios de {{ food }} en la zona {{ area }}. ¿Desearía agregar alguna preferencia más para filtrar las opciones?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando restaurantes de {{ food }} ubicados en la parte {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "He localizado {{ num_restaurants }} restaurantes de {{ food }} en la parte {{ area }}. ¿Quisiera indicar algún otro criterio para limitar los resultados?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Me gustaría encontrar restaurantes de {{ food }} en la zona {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Localicé {{ num_restaurants }} restaurantes de {{ food }} en la zona {{ area }}. ¿Desea especificar alguna otra preferencia para filtrar la búsqueda?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quiero encontrar lugares de {{ food }} en la parte {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Encontré {{ num_restaurants }} lugares de {{ food }} en la parte {{ area }}. ¿Le gustaría añadir algún otro criterio para limitar las opciones?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito restaurantes de {{ food }} en la región {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo {{ num_restaurants }} restaurantes de {{ food }} en la región {{ area }}. ¿Quisiera agregar algún otro detalle para refinar la búsqueda?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando locales de {{ food }} en la zona {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "He ubicado {{ num_restaurants }} locales de {{ food }} en la zona {{ area }}. ¿Le gustaría indicar algún otro requisito para acotar los resultados?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera localizar restaurantes de {{ food }} en la región {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Conseguí {{ num_restaurants }} restaurantes de {{ food }} en la región {{ area }}. ¿Desea establecer algún otro parámetro para reducir la búsqueda?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Busco sitios de {{ food }} en la parte {{ area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "He encontrado {{ num_restaurants }} sitios de {{ food }} en la parte {{ area }}. ¿Tiene algún otro requisito para reducir las opciones?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuáles de ellos están abiertos el {{ weekday }} {{ time_specification }}?"
+        }
+      ]
+    ]
+  },
+  "train_departure_frequency": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco trenes de {{ departure }} a {{ destination }} el {{ weekday }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }} con salida el {{ weekday }}. ¿Tiene alguna hora de salida preferida?"
+      },
+      {
+        "role": "user",
+        "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito trenes desde {{ departure }} hasta {{ destination }} para el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida prevista el {{ weekday }}. ¿Prefiere algún horario de partida en particular?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quiero ver trenes que vayan de {{ departure }} hacia {{ destination }} el día {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} en servicio el {{ weekday }}. ¿Le gustaría salir a alguna hora específica?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera consultar trenes que salgan de {{ departure }} con destino a {{ destination }} para el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con horario programado para el {{ weekday }}. ¿Desearía partir en algún horario particular?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito información sobre trenes que vayan desde {{ departure }} hasta {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} para el {{ weekday }}. ¿Tendría preferencia por alguna hora de partida?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Me interesa encontrar trenes que partan de {{ departure }} rumbo a {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida el {{ weekday }}. ¿Tiene alguna preferencia de horario de salida?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando trenes que salgan de {{ departure }} hacia {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con partida prevista el {{ weekday }}. ¿Prefiere alguna hora de salida en particular?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Requiero trenes que vayan de {{ departure }} a {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida disponible el {{ weekday }}. ¿Prefiere salir a alguna hora en especial?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito ver trenes desde {{ departure }} con destino a {{ destination }} para el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con horario de salida el {{ weekday }}. ¿Desea partir a alguna hora determinada?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Busco trenes que vayan de {{ departure }} a {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} en circulación el {{ weekday }}. ¿Prefiere alguna hora de salida?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito trenes que partan de {{ departure }} hacia {{ destination }} el {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }} con salida programada el {{ weekday }}. ¿Tendría alguna hora de partida preferida?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál es el intervalo medio de salidas entre las {{ query_interval_start }} y las {{ query_interval_end }}?"
+        }
+      ]
+    ]
+  },
+  "hotel_to_restaurant_distance": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco un alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Podría recomendarme algo?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "Le recomiendo {{ hotel_name }}, un {{ hotel_type }}{{ stars_phrase }} con muy buenas reseñas, ubicado en {{ hotel_address }}. ¿Le interesa más información?"
+      },
+      {
+        "role": "user",
+        "content": "Perfecto, me gustaría reservarlo para dos personas. Una habitación doble por {{ num_nights }} noches a partir de mañana."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "¡Su alojamiento ha quedado reservado! ¿Puedo ayudarle en algo más?"
+      },
+      {
+        "role": "user",
+        "content": "¿Podría también recomendarme restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "¿Qué le parece {{ restaurant_name }}? Es un restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} ubicado en {{ restaurant_address }}. ¿Le gustarían más detalles?"
+      },
+      {
+        "role": "user",
+        "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando alojamiento de precio {{ hotel_pricerange }} ubicado en la parte {{ hotel_area_adj }} de la ciudad. ¿Podría sugerirme alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_name }}, es un {{ hotel_type }}{{ stars_phrase }} con excelentes opiniones, situado en {{ hotel_address }}. ¿Desearía conocer más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "Excelente, quisiera hacer la reserva para dos huéspedes. Necesito una habitación doble por {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡La reserva de su alojamiento está confirmada! ¿Hay algo más en lo que pueda servirle?"
+        },
+        {
+          "role": "user",
+          "content": "¿Podría sugerirme lugares de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Qué tal {{ restaurant_name }}? Se trata de un establecimiento de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Desearía obtener más información?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar hospedaje de precio {{ hotel_pricerange }} por la zona {{ hotel_area_adj }}. ¿Tiene alguna sugerencia?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo {{ hotel_name }}, es un {{ hotel_type }}{{ stars_phrase }} con comentarios muy positivos, localizado en {{ hotel_address }}. ¿Quisiera saber más al respecto?"
+        },
+        {
+          "role": "user",
+          "content": "Suena bien, quisiera hacer una reservación para dos huéspedes. Requiero una habitación doble durante {{ num_nights }} noches desde mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Listo, su reservación de hospedaje está confirmada! ¿Necesita ayuda con algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría recomendar opciones de {{ restaurant_food }} por la parte {{ restaurant_area_adj }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le interesaría {{ restaurant_name }}? Se trata de un lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que se encuentra en {{ restaurant_address }}. ¿Desearía conocer más información?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera un alojamiento de precio {{ hotel_pricerange }} ubicado en la parte {{ hotel_area_adj }}. ¿Qué me puede recomendar?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le propongo {{ hotel_name }}, se trata de un {{ hotel_type }}{{ stars_phrase }} con reseñas bastante buenas, situado en {{ hotel_address }}. ¿Quisiera más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "Perfecto, me interesa reservar para dos personas. Necesito una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento está lista! ¿Hay algo más en lo que le pueda servir?"
+        },
+        {
+          "role": "user",
+          "content": "¿Podría darme recomendaciones de restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le gustaría conocer {{ restaurant_name }}? Es un lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que está en {{ restaurant_address }}. ¿Desea más información?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Tiene alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_name }}, es un {{ hotel_type }}{{ stars_phrase }} con valoraciones muy positivas, localizado en {{ hotel_address }}. ¿Le interesaría obtener más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "Estupendo, quisiera hacer la reserva para dos huéspedes. Requiero una habitación doble por {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento está confirmada! ¿Necesita ayuda con algo más?"
+        },
+        {
+          "role": "user",
+          "content": "¿Podría sugerirme también restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le parece bien {{ restaurant_name }}? Es un sitio de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que está ubicado en {{ restaurant_address }}. ¿Quisiera más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }}. ¿Qué opciones me puede ofrecer?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le aconsejo {{ hotel_name }}, es un {{ hotel_type }}{{ stars_phrase }} con comentarios excelentes, que se encuentra en {{ hotel_address }}. ¿Desearía conocer más sobre este lugar?"
+        },
+        {
+          "role": "user",
+          "content": "Muy bien, desearía reservarlo para dos huéspedes. Una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Listo, su alojamiento quedó reservado! ¿Hay alguna otra cosa en la que le pueda asistir?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría dar sugerencias de sitios de {{ restaurant_food }} en la parte {{ restaurant_area_adj }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le interesa {{ restaurant_name }}? Se trata de un establecimiento de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Quisiera obtener más información?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando hospedaje de precio {{ hotel_pricerange }} por la parte {{ hotel_area_adj }}. ¿Qué me sugiere?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le aconsejo {{ hotel_name }}, un {{ hotel_type }}{{ stars_phrase }} con opiniones muy favorables, que está en {{ hotel_address }}. ¿Quisiera saber más?"
+        },
+        {
+          "role": "user",
+          "content": "Excelente, me interesa hacer una reservación para dos personas. Una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su hospedaje quedó reservado! ¿Le puedo ayudar con algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría recomendar lugares de {{ restaurant_food }} por la zona {{ restaurant_area_adj }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le parece interesante {{ restaurant_name }}? Es un lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} situado en {{ restaurant_address }}. ¿Quisiera conocer más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito un alojamiento de precio {{ hotel_pricerange }} ubicado en la zona {{ hotel_area_adj }}. ¿Qué me recomienda?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le propongo {{ hotel_name }}, un {{ hotel_type }}{{ stars_phrase }} con reseñas excelentes, situado en {{ hotel_address }}. ¿Le interesaría más información?"
+        },
+        {
+          "role": "user",
+          "content": "Suena bien, desearía reservarlo para dos huéspedes. Una habitación doble por {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento ha quedado confirmada! ¿Le puedo asistir en algo más?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría también dar opciones de restaurantes de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Qué opina de {{ restaurant_name }}? Se trata de un restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que se encuentra en {{ restaurant_address }}. ¿Desearía más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Tiene alguna sugerencia?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_name }}, se trata de un {{ hotel_type }}{{ stars_phrase }} con valoraciones muy buenas, que está en {{ hotel_address }}. ¿Desea conocer más?"
+        },
+        {
+          "role": "user",
+          "content": "Estupendo, quisiera hacer la reservación para dos huéspedes. Requiero una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Listo, ya quedó reservado su alojamiento! ¿Le puedo colaborar con algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría sugerir también sitios de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le parece {{ restaurant_name }}? Se trata de un restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Quisiera más información?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera encontrar alojamiento de precio {{ hotel_pricerange }} por la zona {{ hotel_area_adj }} de la ciudad. ¿Qué me puede sugerir?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le aconsejo {{ hotel_name }}, se trata de un {{ hotel_type }}{{ stars_phrase }} con reseñas muy positivas, localizado en {{ hotel_address }}. ¿Desea saber más al respecto?"
+        },
+        {
+          "role": "user",
+          "content": "Excelente, me gustaría hacer una reservación para dos huéspedes. Una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su alojamiento ha sido reservado! ¿Le puedo servir en algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría dar recomendaciones de lugares de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le interesa {{ restaurant_name }}? Se trata de un lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que se encuentra en {{ restaurant_address }}. ¿Quisiera conocer más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito hospedaje de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }}. ¿Tiene opciones para sugerirme?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le recomiendo {{ hotel_name }}, un {{ hotel_type }}{{ stars_phrase }} con opiniones bastante favorables, que se encuentra en {{ hotel_address }}. ¿Quisiera obtener más información?"
+        },
+        {
+          "role": "user",
+          "content": "Ideal, desearía hacer la reserva para dos huéspedes. Requiero una habitación doble por {{ num_nights }} noches desde mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reservación de alojamiento está lista! ¿Le puedo ayudar con algo más?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría recomendar opciones de restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Qué le parece {{ restaurant_name }}? Es un lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} situado en {{ restaurant_address }}. ¿Desea conocer más detalles?"
+        },
+        {
+          "role": "user",
+          "content": "¿Puede calcular la distancia en metros desde el alojamiento hasta el restaurante?"
+        }
+      ]
+    ]
+  },
+  "shortest_walking_path": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco un alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Podría recomendarme algo?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "¿Qué le parece {{ hotel_name }}? Es un {{ hotel_type }}{{ stars_phrase }} con muy buenas reseñas, ubicado en {{ hotel_address }}. ¿Le gustaría reservarlo?"
+      },
+      {
+        "role": "user",
+        "content": "Perfecto, me gustaría reservar una habitación doble por {{ num_nights }} noches a partir de mañana."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "¡Su alojamiento ha sido reservado! ¿Hay algo más en lo que pueda ayudarle?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Puede sugerirme alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Qué opina de {{ hotel_name }}? Se trata de un {{ hotel_type }}{{ stars_phrase }} con excelentes comentarios, situado en {{ hotel_address }}. ¿Desearía hacer la reserva?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, por favor. Quisiera una habitación doble para {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su alojamiento ha quedado reservado! ¿Necesita ayuda con alguna otra cosa?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar hospedaje de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Tiene alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le sugiero {{ hotel_name }}. Se trata de un {{ hotel_type }}{{ stars_phrase }} con muy buenas valoraciones, localizado en {{ hotel_address }}. ¿Desea que lo reserve?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, resérvelo. Necesito una habitación doble durante {{ num_nights }} noches, a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡La reserva de su hospedaje está confirmada! ¿Puedo asistirle en algo más?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera encontrar un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Podría orientarme con alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le recomendaría {{ hotel_name }}. Es un {{ hotel_type }}{{ stars_phrase }} con excelentes opiniones, situado en {{ hotel_address }}. ¿Le interesaría hacer la reservación?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, me interesa. Deseo una habitación doble para {{ num_nights }} noches desde mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reservación de alojamiento está lista! ¿Desea que le ayude con algo adicional?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Podría darme alguna sugerencia?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le interesaría {{ hotel_name }}? Es un {{ hotel_type }}{{ stars_phrase }} con opiniones muy positivas, ubicado en {{ hotel_address }}. ¿Desearía que se lo reserve?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, se lo agradecería. Una habitación doble por {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su alojamiento ya está reservado! ¿Necesita algo más en lo que pueda servirle?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito un alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Tiene alguna sugerencia para mí?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Le propongo {{ hotel_name }}. Se trata de un {{ hotel_type }}{{ stars_phrase }} con reseñas muy favorables, localizado en {{ hotel_address }}. ¿Le gustaría que lo reserve?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, adelante. Quiero una habitación doble durante {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su alojamiento ya quedó reservado! ¿Hay algo más con lo que pueda ayudarle?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Ando buscando hospedaje de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Me podría recomendar algo?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le parecería bien {{ hotel_name }}? Es un {{ hotel_type }}{{ stars_phrase }} con comentarios muy buenos, situado en {{ hotel_address }}. ¿Desea que proceda con la reserva?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, proceda. Una habitación doble para {{ num_nights }} noches desde mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡La reserva de su alojamiento está confirmada! ¿Puedo ayudarle con alguna otra cosa?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Requiero un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Podría orientarme con alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le gustaría {{ hotel_name }}? Es un {{ hotel_type }}{{ stars_phrase }} con comentarios muy positivos, ubicado en {{ hotel_address }}. ¿Desearía que lo reserve para usted?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, hágalo. Reserve una habitación doble por {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento está lista! ¿Necesita ayuda con algo más?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando un alojamiento de precio {{ hotel_pricerange }} en la parte {{ hotel_area_adj }} de la ciudad. ¿Tiene alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le interesaría {{ hotel_name }}? Se trata de un {{ hotel_type }}{{ stars_phrase }} con valoraciones muy buenas, localizado en {{ hotel_address }}. ¿Desea que proceda con la reservación?"
+        },
+        {
+          "role": "user",
+          "content": "Sí, perfecto. Necesito una habitación doble para {{ num_nights }} noches, a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento quedó confirmada! ¿Puedo servirle en algo más?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito hallar un alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Podría sugerirme alguna opción?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le convendría {{ hotel_name }}? Es un {{ hotel_type }}{{ stars_phrase }} con reseñas excelentes, ubicado en {{ hotel_address }}. ¿Le gustaría que lo reserve?"
+        },
+        {
+          "role": "user",
+          "content": "Me parece bien. Quisiera una habitación doble durante {{ num_nights }} noches desde mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Su reserva de alojamiento está completa! ¿Desea que le asista con algo más?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera un alojamiento de precio {{ hotel_pricerange }} en la zona {{ hotel_area_adj }} de la ciudad. ¿Podría darme alguna recomendación?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "¿Le vendría bien {{ hotel_name }}? Se trata de un {{ hotel_type }}{{ stars_phrase }} con opiniones muy buenas, situado en {{ hotel_address }}. ¿Desearía reservarlo?"
+        },
+        {
+          "role": "user",
+          "content": "Estupendo. Me gustaría una habitación doble para {{ num_nights }} noches a partir de mañana."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "¡La reserva de su alojamiento está hecha! ¿Puedo ayudarle con algo más?"
+        }
+      ]
+    ]
+  },
+  "directional_relations": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Hola, ¿en qué puedo ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Busco restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "He encontrado {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad. ¿Le gustaría filtrar por rango de precio u otra preferencia?"
+      },
+      {
+        "role": "user",
+        "content": "¿Podría recomendarme algo?"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ restaurant_name }} es un excelente restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} ubicado en {{ restaurant_address }}. ¿Le gustaría reservar una mesa para hoy?"
+      },
+      {
+        "role": "user",
+        "content": "Me gustaría reservar una mesa para dos personas mañana a las {{ booking_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "He reservado una mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Hay algo más en lo que pueda ayudarle?"
+      },
+      {
+        "role": "user",
+        "content": "Gracias. Me gustaría obtener información sobre {{ attraction_name }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_attraction"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_attraction"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ attraction_name }} es un {{ attraction_type }} ubicado en {{ attraction_address }} en la zona {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Desea más información al respecto?"
+      },
+      {
+        "role": "user",
+        "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando locales de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "He localizado {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad. ¿Desearía aplicar algún filtro por categoría de precio o alguna otra característica?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría sugerir alguno?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un magnífico local de {{ restaurant_food }} de precio {{ restaurant_pricerange }} situado en {{ restaurant_address }}. ¿Desearía hacer una reservación para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera hacer una reservación para dos comensales mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "He realizado una reservación en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos comensales. ¿Necesita ayuda con algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "Gracias. Quisiera saber sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} situado en {{ attraction_address }} en la zona {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Requiere información adicional sobre esto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar sitios de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Dispongo de {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad. ¿Le interesaría ordenar los resultados por nivel de precio o algún otro criterio?"
+        },
+        {
+          "role": "user",
+          "content": "¿Qué lugar me aconsejaría?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un estupendo lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que se encuentra en {{ restaurant_address }}. ¿Desearía apartar una mesa para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito apartar una mesa para dos comensales mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya he apartado una mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos comensales. ¿Puedo asistirle con algo más?"
+        },
+        {
+          "role": "user",
+          "content": "Se lo agradezco. Quisiera conocer detalles acerca de {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} que se encuentra en {{ attraction_address }} en la parte {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Le gustaría conocer más detalles sobre este lugar?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando restaurantes de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Encontré {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad. ¿Quisiera filtrar por rango de precios o alguna otra preferencia?"
+        },
+        {
+          "role": "user",
+          "content": "¿Podría recomendarme alguno?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un fantástico restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Le gustaría reservar mesa para hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera reservar mesa para dos personas mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya reservé mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Hay alguna otra cosa en la que le pueda ayudar?"
+        },
+        {
+          "role": "user",
+          "content": "Gracias. Quisiera obtener información acerca de {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} localizado en {{ attraction_address }} en la parte {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Necesita más información sobre esto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Ando buscando lugares de {{ restaurant_food }} en la región {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Localicé {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la región {{ restaurant_area_adj }} de la ciudad. ¿Le gustaría clasificar la lista por categoría de precio o alguna otra cosa?"
+        },
+        {
+          "role": "user",
+          "content": "¿Cuál me sugeriría?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un muy buen lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} en {{ restaurant_address }}. ¿Quisiera reservar para hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Deseo reservar para dos personas mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Listo, reservé en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Necesita algo más?"
+        },
+        {
+          "role": "user",
+          "content": "Le agradezco. Me interesa saber sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} en {{ attraction_address }} en la región {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Quisiera saber más sobre ello?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera encontrar opciones de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad. ¿Preferiría filtrar según el rango de precio o algún otro aspecto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Qué opción me recomendaría?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es una opción excelente de {{ restaurant_food }} de precio {{ restaurant_pricerange }} ubicada en {{ restaurant_address }}. ¿Quisiera hacer reserva para hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Desearía hacer reserva para dos personas mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Perfecto, hice la reserva en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Puedo ayudarle con algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "Gracias. Desearía conseguir información sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} ubicado en {{ attraction_address }} en la zona {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Le interesaría obtener más información al respecto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar restaurantes de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Localicé {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad. ¿Desearía afinar la búsqueda por rango de precio u otra característica?"
+        },
+        {
+          "role": "user",
+          "content": "¿Podría sugerirme algo?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un magnífico restaurante de {{ restaurant_food }} de precio {{ restaurant_pricerange }} situado en {{ restaurant_address }}. ¿Le interesaría reservar una mesa para hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera reservar una mesa para dos personas mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya reservé una mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Puedo servirle en algo más?"
+        },
+        {
+          "role": "user",
+          "content": "Gracias. Quisiera conseguir información sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} situado en {{ attraction_address }} en la zona {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Necesita más información al respecto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando establecimientos de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Encontré {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad. ¿Le interesaría seleccionar por categoría de precio u otro criterio?"
+        },
+        {
+          "role": "user",
+          "content": "¿Qué me recomendaría?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un excelente establecimiento de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Desearía apartar una mesa para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera apartar una mesa para dos comensales mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya aparté una mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos comensales. ¿Requiere ayuda con algo más?"
+        },
+        {
+          "role": "user",
+          "content": "Se lo agradezco. Desearía conseguir información sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} que se encuentra en {{ attraction_address }} en la parte {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Requiere más información sobre ello?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Estoy buscando sitios de {{ restaurant_food }} en la región {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Tengo {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la región {{ restaurant_area_adj }} de la ciudad. ¿Quisiera ordenar la selección por nivel de precio o alguna otra opción?"
+        },
+        {
+          "role": "user",
+          "content": "¿Qué sitio me aconsejaría?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un espléndido sitio de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que está en {{ restaurant_address }}. ¿Desearía hacer una reserva para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Desearía hacer una reserva para dos comensales mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya hice la reserva en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos comensales. ¿Le puedo ayudar con alguna otra cosa?"
+        },
+        {
+          "role": "user",
+          "content": "Le agradezco. Desearía saber sobre {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} que está en {{ attraction_address }} en la región {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Quisiera más información sobre esto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Necesito encontrar lugares de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Localicé {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la parte {{ restaurant_area_adj }} de la ciudad. ¿Desearía seleccionar según el nivel de precio o algún otro aspecto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría aconsejar alguno?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un estupendo lugar de {{ restaurant_food }} de precio {{ restaurant_pricerange }} que se encuentra en {{ restaurant_address }}. ¿Quisiera hacer reservación para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Quisiera hacer reservación para dos comensales mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya hice la reservación en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos comensales. ¿Le puedo servir en algo adicional?"
+        },
+        {
+          "role": "user",
+          "content": "Se lo agradezco. Me interesa obtener información acerca de {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} que está en {{ attraction_address }} en la parte {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Le gustaría más información sobre ello?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Hola, ¿en qué puedo ayudarle?"
+        },
+        {
+          "role": "user",
+          "content": "Ando en busca de locales de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Cuento con {{ num_restaurants }} {{ restaurants_noun }} de {{ restaurant_food }} en la zona {{ restaurant_area_adj }} de la ciudad. ¿Preferiría organizar los resultados por categoría de precio o alguna otra cosa?"
+        },
+        {
+          "role": "user",
+          "content": "¿Me podría recomendar alguno?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} es un buen local de {{ restaurant_food }} de precio {{ restaurant_pricerange }} localizado en {{ restaurant_address }}. ¿Desearía reservar mesa para el día de hoy?"
+        },
+        {
+          "role": "user",
+          "content": "Me interesaría reservar mesa para dos personas mañana a las {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Ya he reservado mesa en {{ restaurant_name }} para mañana a las {{ booking_time }} para dos personas. ¿Necesita alguna otra cosa?"
+        },
+        {
+          "role": "user",
+          "content": "Le agradezco. Me interesa conseguir información acerca de {{ attraction_name }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} es un {{ attraction_type }} localizado en {{ attraction_address }} en la zona {{ attraction_area_adj }} de la ciudad.{{ attraction_fee_info }} ¿Quisiera obtener más información sobre esto?"
+        },
+        {
+          "role": "user",
+          "content": "¿Está {{ attraction_name }} al {{ asked_direction }} de {{ restaurant_name }}?"
+        }
+      ]
+    ]
+  }
+}

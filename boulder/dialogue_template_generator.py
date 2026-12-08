@@ -181,6 +181,7 @@ def generate_paraphrases(
     api: str = "openrouter",
     num_paraphrases: int = 10,
     max_retries: int = 3,
+    language: str = "English",
 ) -> list[list[dict]]:
     filtered_dialogue, removed_messages = remove_messages_and_track_indices(original_dialogue)
 
@@ -200,6 +201,7 @@ def generate_paraphrases(
         prompt = PARAPHRASE_PROMPT_TEMPLATE.render(
             dialogue=filtered_dialogue,
             previous_paraphrases=previous_filtered_paraphrases,
+            language=language,
         )
         generator = DialogueTemplateGenerator(
             prompt, model=model, temperature=temperature, api_key=api_key,

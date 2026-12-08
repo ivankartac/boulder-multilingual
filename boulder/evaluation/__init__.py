@@ -19,6 +19,10 @@ from boulder.evaluation.evaluators import (
     evaluate_restaurants_task,
     evaluate_time_task,
 )
+from boulder.evaluation.instruction_following import (
+    InstructionCheck,
+    count_sentences,
+)
 from boulder.evaluation.pipeline import (
     EvalResults,
     EvaluationPipeline,

@@ -1,0 +1,3334 @@
+{
+  "train_ticket_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám vlak {{ departure }} do {{ destination }}, který odjíždí {{ weekday }} mezi {{ start_time }} a {{ end_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "Vlak odjíždí v {{ leave_at }}. Vyhovuje vám to?"
+      },
+      {
+        "role": "user",
+        "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlakové spojení {{ departure }} do {{ destination }}, které jede {{ weekday }} v čase od {{ start_time }} do {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vyjíždí v {{ leave_at }}. Je to pro vás v pořádku?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych vlak {{ departure }} do {{ destination }}, co vyjíždí {{ weekday }} v čase od {{ start_time }} do {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vám jede v {{ leave_at }}. Bude vám to tak vyhovovat?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním vlak {{ departure }} do {{ destination }}, který pojede {{ weekday }} v časovém rozmezí {{ start_time }} až {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak odjíždí v čase {{ leave_at }}. Je to pro vás přijatelné?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }}, který pojede {{ weekday }} v intervalu od {{ start_time }} do {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vyjede v {{ leave_at }}. Bude vám to takto vyhovovat?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám spojení {{ departure }} do {{ destination }}, které pojede {{ weekday }} v čase mezi {{ start_time }} a {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak odjede v {{ leave_at }}. Hodí se vám to?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám vlak {{ departure }} do {{ destination }}, co odjíždí {{ weekday }} v rozmezí {{ start_time }} až {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vám odjíždí v {{ leave_at }}. Vyhovuje vám to?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }}, který odjíždí {{ weekday }} v čase od {{ start_time }} do {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak odjede v {{ leave_at }}. Je to pro vás v pořádku?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám spojení {{ departure }} do {{ destination }}, které by odjíždělo {{ weekday }} v době od {{ start_time }} do {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vám odjíždí v {{ leave_at }}. Je to pro vás přijatelné?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych vlak {{ departure }} do {{ destination }}, který jede {{ weekday }} v intervalu {{ start_time }} až {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vyjíždí v {{ leave_at }}. Bude vám to tak vyhovovat?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám vlak {{ departure }} do {{ destination }}, který by jel {{ weekday }} v časovém okně {{ start_time }} až {{ end_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "Vlak vám jede v {{ leave_at }}. Je to pro vás v pořádku?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nejprve spočítat celkovou cenu? {{ num_people }}.{{ person_string }} Kolik by to stálo?"
+        }
+      ]
+    ]
+  },
+  "accommodation_price": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám {{ query_desc }}. Můžete mi něco doporučit?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "Doporučuji {{ hotel_formatted }}. Chtěl byste ho zarezervovat?"
+      },
+      {
+        "role": "user",
+        "content": "{{ user_message }}"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju {{ query_desc }}. Máte pro mě nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Navrhuji vám {{ hotel_formatted }}. Měl byste o něj zájem?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ query_desc }}. Máte nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabízím vám {{ hotel_formatted }}. Přejete si ho zarezervovat?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ query_desc }}. Umíte mi poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám nabídnout {{ hotel_formatted }}. Měl byste o něj zájem?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji {{ query_desc }}. Dokážete mi něco doporučit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám doporučit {{ hotel_formatted }}. Máte zájem o rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ query_desc }}. Víte o něčem vhodném?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Mám tady například {{ hotel_formatted }}. Můžu vám udělat rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Snažím se najít {{ query_desc }}. Měl byste pro mě nějaký návrh?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám nabídnout {{ hotel_formatted }}. Máte zájem o rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ query_desc }}. Můžete mi něco najít?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Co takhle {{ hotel_formatted }}? Přejete si ho zarezervovat?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ query_desc }}. Mohl byste mi něco poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám nabídnout {{ hotel_formatted }}. Zajímala by vás rezervace?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ query_desc }}. Umíte mi něco doporučit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Doporučil bych {{ hotel_formatted }}. Chtěl byste provést rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ query_desc }}. Máte nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Navrhl bych vám {{ hotel_formatted }}. Máte zájem o rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "{{ user_message }}"
+        }
+      ]
+    ]
+  },
+  "train_departure_time": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám vlak {{ departure }} do {{ destination }} na dnes."
+      },
+      {
+        "role": "assistant",
+        "content": "V kolik hodin byste chtěl odjet?"
+      },
+      {
+        "role": "user",
+        "content": "Nejdříve mohu odjet v {{ earliest_departure_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }}, které odjíždějí dnes od {{ earliest_departure_time }}. Máte nějaké další požadavky?"
+      },
+      {
+        "role": "user",
+        "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji najít spojení {{ departure }} do {{ destination }} na dnešní den."
+        },
+        {
+          "role": "assistant",
+          "content": "V kolik hodin by se vám to hodilo?"
+        },
+        {
+          "role": "user",
+          "content": "Nejdřív můžu vyrazit v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které dnes vyjíždějí od {{ earliest_departure_time }}. Máte nějaké speciální požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy máte v plánu vyjet?"
+        },
+        {
+          "role": "user",
+          "content": "Odjet můžu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které dnes jedou od {{ earliest_departure_time }}. Potřebujete ještě něco dalšího?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním spojení {{ departure }} do {{ destination }} na dnešní den."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy máte v plánu vyrazit?"
+        },
+        {
+          "role": "user",
+          "content": "Můžu odjet nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co dnes odjíždějí od {{ earliest_departure_time }}. Máte ještě nějaké další požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "V kolik byste chtěl odjet?"
+        },
+        {
+          "role": "user",
+          "content": "Vyjet můžu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které dnes vyjíždějí od {{ earliest_departure_time }}. Přejete si ještě něco?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám vlak {{ departure }} do {{ destination }} na dnešní den."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy máte v plánu odjet?"
+        },
+        {
+          "role": "user",
+          "content": "Vyrazit můžu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co dnes odjíždějí od {{ earliest_departure_time }}. Přejete si ještě nějaké další úpravy?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "V jaký čas by se vám to hodilo?"
+        },
+        {
+          "role": "user",
+          "content": "Odjet můžu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co dnes vyjíždějí od {{ earliest_departure_time }}. Máte nějaké speciální požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám spojení {{ departure }} do {{ destination }} na dnešní den."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy si přejete vyrazit?"
+        },
+        {
+          "role": "user",
+          "content": "Nejdřív můžu vyjet v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které dnes odjíždějí od {{ earliest_departure_time }}. Máte ještě nějaké další požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy byste rád odjel?"
+        },
+        {
+          "role": "user",
+          "content": "Odjet mohu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co dnes odjíždějí od {{ earliest_departure_time }}. Potřebujete ještě něco navíc?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "Jaký čas by vám vyhovoval?"
+        },
+        {
+          "role": "user",
+          "content": "Vyrazit mohu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co jedou dnes od {{ earliest_departure_time }}. Máte ještě nějaké přání?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }} na dnešek."
+        },
+        {
+          "role": "assistant",
+          "content": "Kdy byste chtěl vyrazit?"
+        },
+        {
+          "role": "user",
+          "content": "Vyjet můžu nejdřív v {{ earliest_departure_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, co dnes vyjíždějí od {{ earliest_departure_time }}. Máte ještě nějaké další požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "V kolik odjíždí poslední vlak, který mě dopraví do {{ destination }} před západem slunce?"
+        }
+      ]
+    ]
+  },
+  "restaurants_opening_hours": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám {{ food }} restauraci {{ area_adj }} části města."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Máte nějaké další preference, které by pomohly zúžit výběr?"
+      },
+      {
+        "role": "user",
+        "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Podařilo se mi najít {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Máte ještě nějaké další požadavky, které by mi pomohly zúžit vyhledávání?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části. Máte nějaké speciální požadavky na zúžení tohoto výběru?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Mám pro vás {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Máte nějaká další kritéria pro užší výběr?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části. Chcete zadat další kritéria pro lepší výběr?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Přejete si upřesnit výběr dalšími požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části. Máte nějaké další požadavky, které by pomohly zúžit výběr?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Podařilo se mi najít {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Máte ještě nějaké další požadavky pro zúžení výběru?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ food }} restauraci {{ area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části. Máte nějaké další požadavky na upřesnění výběru?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Máte nějaké další požadavky pro upřesnění výběru?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ food }} restauraci {{ area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ food_counted }} {{ restaurants_noun }} {{ area_adj }} části města. Chcete specifikovat další požadavky pro zúžení výběru?"
+        },
+        {
+          "role": "user",
+          "content": "Které z nich jsou otevřené {{ weekday }} {{ time_specification }}?"
+        }
+      ]
+    ]
+  },
+  "train_departure_frequency": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám vlaky {{ departure }} do {{ destination }} {{ weekday }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_trains"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_trains"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ found_trains_phrase }}, které odjíždějí {{ weekday }}. Máte preferovanou dobu odjezdu?"
+      },
+      {
+        "role": "user",
+        "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju najít spoje {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které jedou {{ weekday }}. Máte nějakou představu o čase odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které jedou {{ weekday }}. Máte nějaké přání ohledně času odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které jezdí {{ weekday }}. Máte nějakou preferenci ohledně doby odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které vyjíždějí {{ weekday }}. Máte preferovaný čas odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které pojedou {{ weekday }}. Máte preferenci ohledně času odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Zajímají mě spoje {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které vyjíždějí {{ weekday }}. Máte nějakou preferenci ohledně doby odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Zajímal by mě vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které vyrážejí {{ weekday }}. Máte nějakou představu o čase odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Chtěl bych vlak {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které odjedou {{ weekday }}. Máte nějakou preferovanou dobu odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám spojení {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které jedou {{ weekday }}. Máte nějaký preferovaný čas odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Zajímají mě vlaky {{ departure }} do {{ destination }} {{ weekday }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_trains"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_trains"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ found_trains_phrase }}, které vyjedou {{ weekday }}. Máte nějaké přání ohledně času odjezdu?"
+        },
+        {
+          "role": "user",
+          "content": "Jaký je průměrný interval odjezdů mezi {{ query_interval_start }} a {{ query_interval_end }}?"
+        }
+      ]
+    ]
+  },
+  "hotel_to_restaurant_distance": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi něco doporučit?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "Doporučuji {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} se skvělými recenzemi na adrese {{ hotel_address }}. Máte zájem o více informací?"
+      },
+      {
+        "role": "user",
+        "content": "Děkuju, rád bych ho rezervoval pro dvě osoby. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "Váš hotel byl rezervován! Mohu vám pomoci s něčím dalším?"
+      },
+      {
+        "role": "user",
+        "content": "Můžete mi také doporučit nějakou {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "Co takhle {{ restaurant_name }}? Je to {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na adrese {{ restaurant_address }}. Chtěli byste více informací?"
+      },
+      {
+        "role": "user",
+        "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji najít {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části. Máte nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Zkuste {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s výbornými hodnoceními na {{ hotel_address }}. Chcete víc informací?"
+        },
+        {
+          "role": "user",
+          "content": "Perfektní, chtěl bych ho zarezervovat pro dva lidi. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace hotelu je hotová! Můžu vám ještě s něčím pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Umíte mi poradit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co například {{ restaurant_name }}? Jedná se o {{ restaurant_pricerange_m }} {{ restaurant_food_sg_m }} podnik na adrese {{ restaurant_address }}. Zajímají vás další detaily?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části. Máte pro mě nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabízím vám {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s vynikajícími recenzemi na {{ hotel_address }}. Přejete si další detaily?"
+        },
+        {
+          "role": "user",
+          "content": "To zní dobře, chtěl bych si jej zarezervovat pro dva hosty. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} počínaje zítřejším dnem."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace je potvrzena! Mohu vám ještě nějak pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi poradit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co třeba {{ restaurant_name }}? Jedná se o {{ restaurant_pricerange_acc }} {{ restaurant_food }} restauraci na {{ restaurant_address }}. Chcete další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Mohu vám nabídnout {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s vynikajícím hodnocením na {{ hotel_address }}. Zajímají vás další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Výborně, chtěl bych provést rezervaci pro dva lidi. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace byla úspěšně vytvořena! Potřebujete ještě s něčím pomoct?"
+        },
+        {
+          "role": "user",
+          "content": "Mohl byste mi taky poradit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co například {{ restaurant_name }}? Jde o {{ restaurant_pricerange_acc }} {{ restaurant_food }} restauraci na adrese {{ restaurant_address }}. Máte zájem o podrobnější informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části. Můžete mi něco navrhnout?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Doporučil bych {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s vynikajícími recenzemi na {{ hotel_address }}. Přejete si více detailů?"
+        },
+        {
+          "role": "user",
+          "content": "Výborně, rád bych si jej zarezervoval pro dvě osoby. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřejšího dne."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho ubytování je potvrzena! Mohu vám ještě nějak posloužit?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi taky doporučit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co třeba {{ restaurant_name }}? Je to {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Zajímaly by vás další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych najít {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části. Máte nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Navrhuji vám {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s výbornými recenzemi na {{ hotel_address }}. Máte zájem o více detailů?"
+        },
+        {
+          "role": "user",
+          "content": "Perfektní, chtěl bych si jej rezervovat pro dvě osoby. Pokoj s manželskou postelí na {{ num_nights }} {{ nights_noun }} od zítřejšího dne."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace hotelu je dokončena! Mohu vám být ještě s něčím nápomocný?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi také doporučit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Zkuste {{ restaurant_name }}. Jde o {{ restaurant_pricerange_m }} {{ restaurant_food_sg_m }} podnik na {{ restaurant_address }}. Zajímaly by vás bližší údaje?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabízím vám {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s vynikajícími recenzemi na {{ hotel_address }}. Chtěli byste vědět víc?"
+        },
+        {
+          "role": "user",
+          "content": "Výborně, rád bych si ho rezervoval pro dva lidi. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} počínaje zítřkem."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho hotelu byla provedena! Můžu vám ještě s něčím pomoct?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi poradit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co říkáte na {{ restaurant_name }}? Je to {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Zajímaly by vás další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi nějaké poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Zkuste {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s perfektními hodnoceními na {{ hotel_address }}. Chcete další informace?"
+        },
+        {
+          "role": "user",
+          "content": "To je super, rád bych si ho zarezervoval pro dvě osoby. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho hotelu je hotová! Můžu vám ještě nějak pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi ještě doporučit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Navrhuju {{ restaurant_name }}. To je {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Máte zájem o další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Umíte mi nějaké navrhnout?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Navrhuji vám {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s perfektními ohlasy na adrese {{ hotel_address }}. Přejete si další podrobnosti?"
+        },
+        {
+          "role": "user",
+          "content": "Chtěl bych ho zarezervovat pro dva hosty. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace byla vytvořena! Můžu vám být ještě v něčem užitečný?"
+        },
+        {
+          "role": "user",
+          "content": "Dokázali byste mi ještě poradit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabízím vám {{ restaurant_name }}. Jedná se o {{ restaurant_pricerange_acc }} {{ restaurant_food }} restauraci na adrese {{ restaurant_address }}. Chcete více podrobností?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte pro mě nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Určitě vám doporučuji {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s vynikajícím hodnocením na adrese {{ hotel_address }}. Přejete si více informací?"
+        },
+        {
+          "role": "user",
+          "content": "To je skvělé, rád bych si jej rezervoval pro dva hosty. Dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} začínající zítřkem."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace byla potvrzena! Přejete si pomoct s něčím dalším?"
+        },
+        {
+          "role": "user",
+          "content": "Umíte mi doporučit {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabízím vám {{ restaurant_name }}. Je to {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Přejete si podrobnější informace?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Doporučil bych vám {{ hotel_name }}, {{ stars_phrase }}{{ hotel_type }} s perfektními recenzemi na adrese {{ hotel_address }}. Zajímaly by vás další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Chtěl bych si jej zarezervovat pro dva lidi. Pokoj s dvojlůžkem na {{ num_nights }} {{ nights_noun }} počínaje zítřejším dnem."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho ubytování byla vytvořena! Přejete si ještě nějakou pomoc?"
+        },
+        {
+          "role": "user",
+          "content": "Umíte mi poradit i {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Co například {{ restaurant_name }}? Jedná se o {{ restaurant_pricerange_m }} {{ restaurant_food_sg_m }} podnik na {{ restaurant_address }}. Máte zájem o více detailů?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi spočítat vzdálenost v metrech od hotelu k restauraci?"
+        }
+      ]
+    ]
+  },
+  "shortest_walking_path": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi něco doporučit?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_hotel"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_hotel"
+      },
+      {
+        "role": "assistant",
+        "content": "Co takhle {{ hotel_name }}? Je to {{ stars_phrase }}{{ hotel_type }} se skvělými recenzemi na adrese {{ hotel_address }}. Chtěli byste ho rezervovat?"
+      },
+      {
+        "role": "user",
+        "content": "Ano, rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "Váš hotel byl rezervován! Je něco dalšího, s čím vám mohu pomoci?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaké tipy?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám nabídnout {{ hotel_name }}. Jedná se o {{ stars_phrase }}{{ hotel_type }} s vynikajícím hodnocením na adrese {{ hotel_address }}. Přejete si provést rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše ubytování je zarezervováno! Mohu vám ještě s něčím dalším pomoci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Určitě vám můžu nabídnout {{ hotel_name }}. Tento {{ stars_phrase }}{{ hotel_type }} má vynikající ohlasy a najdete ho na adrese {{ hotel_address }}. Mám vám ho zarezervovat?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju, rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace hotelu je dokončena! Potřebujete ještě nějakou další pomoc?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi něco poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám doporučit {{ hotel_name }}. Jedná se o {{ stars_phrase }}{{ hotel_type }} s výbornými hodnoceními, který se nachází na {{ hotel_address }}. Mám pro vás zajistit rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju, rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vaše rezervace ubytování je potvrzena! Můžu vám ještě nějak pomoci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Mohl byste mi něco navrhnout?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Měl bych pro vás {{ hotel_name }}. Je to {{ stars_phrase }}{{ hotel_type }} s velmi dobrými recenzemi, nachází se na {{ hotel_address }}. Přejete si rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho hotelu je hotová! Mohu vám ještě s něčím dalším pomoci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Nabídl bych vám {{ hotel_name }}. Tento {{ stars_phrase }}{{ hotel_type }} má skvělé recenze a nachází se na adrese {{ hotel_address }}. Zajistím vám rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho ubytování je potvrzena! Potřebujete pomoct s něčím dalším?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte pro mě nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Zkuste třeba {{ hotel_name }}. Je to {{ stars_phrase }}{{ hotel_type }} s opravdu dobrými hodnoceními, adresa je {{ hotel_address }}. Máte zájem o rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju, rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace je potvrzena! Potřebujete ještě s něčím pomoct?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Můžete mi něco doporučit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Můžu vám nabídnout {{ hotel_name }}. Jde o {{ stars_phrase }}{{ hotel_type }} s výbornými recenzemi, který sídlí na {{ hotel_address }}. Chtěli byste provést rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Váš hotel je zarezervován! Je ještě něco, s čím vám mohu pomoci?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřeboval bych {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaký tip?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Mohl bych vám nabídnout {{ hotel_name }}. Jedná se o {{ stars_phrase }}{{ hotel_type }} s opravdu skvělými ohlasy, adresa je {{ hotel_address }}. Mám pro vás zajistit rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Rezervace vašeho hotelu je hotová! Můžu vám ještě nějak být nápomocen?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Máte nějaké doporučení?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Zkuste například {{ hotel_name }}. Je to {{ stars_phrase }}{{ hotel_type }} s výbornými hodnoceními na {{ hotel_address }}. Mám vám ho zarezervovat?"
+        },
+        {
+          "role": "user",
+          "content": "Rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Váš hotel je zarezervován! Potřebujete ještě něco dalšího?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuju {{ hotel_pricerange }} ubytování {{ hotel_area_adj }} části města. Mohl byste mi něco poradit?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_hotel"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_hotel"
+        },
+        {
+          "role": "assistant",
+          "content": "Doporučil bych {{ hotel_name }}. Jedná se o {{ stars_phrase }}{{ hotel_type }} s velmi dobrými recenzemi, nachází se na {{ hotel_address }}. Přejete si rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju, rád bych rezervoval dvoulůžkový pokoj na {{ num_nights }} {{ nights_noun }} od zítřka."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Váš hotel je rezervován! Mohu vám pomoci s něčím dalším?"
+        }
+      ]
+    ]
+  },
+  "directional_relations": {
+    "original": [
+      {
+        "role": "assistant",
+        "content": "Dobrý den, jak vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_restaurant"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_restaurant"
+      },
+      {
+        "role": "assistant",
+        "content": "Našel jsem {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části města. Chcete výběr zúžit podle cenové kategorie nebo jiné preference?"
+      },
+      {
+        "role": "user",
+        "content": "Můžete mi něco doporučit?"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ restaurant_name }} je skvělá {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na adrese {{ restaurant_address }}. Přejete si rezervovat stůl?"
+      },
+      {
+        "role": "user",
+        "content": "Ano, chtěl bych rezervovat stůl pro dvě osoby zítra v {{ booking_time }}."
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_booking"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_booking"
+      },
+      {
+        "role": "assistant",
+        "content": "Rezervoval jsem pro vás stůl v restauraci {{ restaurant_name }} na zítra v {{ booking_time }} pro dvě osoby. Je něco dalšího, s čím vám mohu pomoci?"
+      },
+      {
+        "role": "user",
+        "content": "Děkuju. Můžete mi dát nějaké informace o {{ attraction_name }}?"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_call_attraction"
+      },
+      {
+        "role": "placeholder",
+        "content": "tool_response_attraction"
+      },
+      {
+        "role": "assistant",
+        "content": "{{ attraction_name }} je {{ attraction_type }} na adrese {{ attraction_address }} {{ attraction_area_adj }} části města.{{ attraction_fee_info }} Přejete si více informací?"
+      },
+      {
+        "role": "user",
+        "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+      }
+    ],
+    "paraphrases": [
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Podařilo se mi najít {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Chcete zúžit výběr podle ceny nebo máte nějaké další přání?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou doporučit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je výborná {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace umístěná na {{ restaurant_address }}. Přejete si zarezervovat místa?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, rád bych si zarezervoval stůl pro dva lidi na zítřek na {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Zarezervoval jsem vám stůl v {{ restaurant_name }} na zítřek v {{ booking_time }} pro dvě osoby. Mohu vám ještě s něčím dalším pomoct?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju. Můžete mi dát informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} nacházející se na adrese {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Máte zájem o další podrobnosti?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části města. Přejete si, abych výběr zúžil dle ceny nebo máte jiné požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou poradit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je vynikající {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace, kterou najdete na {{ restaurant_address }}. Máte zájem o rezervaci stolu?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, potřeboval bych rezervovat stůl pro dva na zítřek v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Zarezervoval jsem vám stůl v {{ restaurant_name }} na zítřek v {{ booking_time }} pro dvě osoby. Mohu vám ještě nějak pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuji. Můžete mi říct něco o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} nacházející se na {{ attraction_address }} {{ attraction_area_adj }} části města.{{ attraction_fee_info }} Chcete další detaily?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Potřebuji {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Mám pro vás {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Můžu vám pomoci zúžit výběr podle cenové kategorie nebo máte jiné preference?"
+        },
+        {
+          "role": "user",
+          "content": "Mohl byste mi některou navrhnout?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je perfektní {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace, kterou naleznete na {{ restaurant_address }}. Přejete si rezervovat místa?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, chtěl bych si zarezervovat stůl pro dvě osoby na zítřek na {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Stůl v restauraci {{ restaurant_name }} je zarezervován na zítřek v {{ booking_time }} pro dva hosty. Mohu vám ještě pomoci s něčím jiným?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju. Můžete mi říct něco o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} nacházející se na {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Chcete další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Podařilo se mi najít {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části města. Mám vám pomoci s výběrem podle ceny nebo máte nějaké další požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou poradit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je vynikající {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace, která se nachází na {{ restaurant_address }}. Máte zájem si zarezervovat stůl?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, rád bych si rezervoval stůl pro dva lidi na zítřek v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vytvořil jsem pro vás rezervaci v {{ restaurant_name }} na zítřek v {{ booking_time }} pro dvě osoby. Je tu ještě něco, s čím vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuji vám. Můžete mi dát informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} nacházející se na {{ attraction_address }} {{ attraction_area_adj }} části města.{{ attraction_fee_info }} Máte zájem o více informací?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Přejete si výběr zúžit podle cenové kategorie nebo máte jiné požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Mohl byste mi nějakou doporučit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je skvělá {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Přejete si zarezervovat stůl?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, potřeboval bych si rezervovat stůl pro dva na zítřek v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Provedl jsem rezervaci v restauraci {{ restaurant_name }} na zítřek v {{ booking_time }} pro dvě osoby. Mohu vám ještě s něčím dalším posloužit?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuji. Můžete mi dát informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Máte zájem o další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Mám zde {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části města. Přejete si zúžit výběr podle cenové kategorie nebo máte nějaké jiné požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou navrhnout?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je skvělá {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na {{ restaurant_address }}. Přejete si provést rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, potřeboval bych rezervovat stůl pro dvě osoby na zítra v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Provedl jsem rezervaci stolu v {{ restaurant_name }} na zítra v {{ booking_time }} pro dvě osoby. Je ještě něco, s čím vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju. Můžete mi poskytnout nějaké informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na {{ attraction_address }} {{ attraction_area_adj }} části města.{{ attraction_fee_info }} Zajímají vás další podrobnosti?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Našel jsem {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Mohu vám pomoci zúžit výběr dle cenové kategorie nebo máte jiné přání?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou doporučit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je vynikající {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace nacházející se na {{ restaurant_address }}. Chcete si tam zarezervovat stůl?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, rád bych zarezervoval stůl pro dvě osoby na zítřek v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Zarezervoval jsem vám stůl v restauraci {{ restaurant_name }} na zítřek v {{ booking_time }} pro dvě osoby. Mohu vám ještě nějak pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju. Můžete mi říct něco o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na adrese {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Zajímají vás další podrobnosti?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Podařilo se mi najít {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Mám vám výběr zúžit podle ceny nebo máte jiná přání?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi něco doporučit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je vynikající {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace na adrese {{ restaurant_address }}. Chcete si rezervovat místa?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, rád bych si rezervoval stůl pro dva na zítřek v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Vytvořil jsem vám rezervaci v restauraci {{ restaurant_name }} na zítřek v {{ booking_time }} pro dva hosty. Je něco jiného, s čím vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuji. Můžete mi říct něco o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na adrese {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Zajímají vás další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Sháním {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Mám pro vás {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části. Přejete si zúžit výběr podle ceny nebo máte další požadavky?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi nějakou poradit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je perfektní {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace umístěná na {{ restaurant_address }}. Máte zájem o rezervaci?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, potřeboval bych zarezervovat stůl pro dva lidi na zítra v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Připravil jsem vám rezervaci v {{ restaurant_name }} na zítra v {{ booking_time }} pro dvě osoby. Mohu vám s něčím dalším posloužit?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuji. Můžete mi sdělit nějaké informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na {{ attraction_address }} {{ attraction_area_adj }} části.{{ attraction_fee_info }} Zajímají vás další detaily?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ],
+      [
+        {
+          "role": "assistant",
+          "content": "Dobrý den, jak vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Hledám {{ restaurant_food }} restauraci {{ restaurant_area_adj }} části města."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_restaurant"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_restaurant"
+        },
+        {
+          "role": "assistant",
+          "content": "Objevil jsem {{ num_restaurants }} {{ restaurant_food_counted }} {{ restaurants_noun }} {{ restaurant_area_adj }} části města. Přejete si výběr zúžit podle cenové úrovně nebo máte nějaké další preference?"
+        },
+        {
+          "role": "user",
+          "content": "Můžete mi něco poradit?"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ restaurant_name }} je vynikající {{ restaurant_pricerange }} {{ restaurant_food_sg }} restaurace umístěná na adrese {{ restaurant_address }}. Měl byste zájem o rezervaci stolu?"
+        },
+        {
+          "role": "user",
+          "content": "Ano, rád bych si zarezervoval stůl pro dvě osoby na zítra v {{ booking_time }}."
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_booking"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_booking"
+        },
+        {
+          "role": "assistant",
+          "content": "Připravil jsem pro vás rezervaci v restauraci {{ restaurant_name }} na zítra v {{ booking_time }} pro dvě osoby. Je něco dalšího, s čím vám mohu pomoci?"
+        },
+        {
+          "role": "user",
+          "content": "Děkuju. Můžete mi dát nějaké informace o {{ attraction_name }}?"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_call_attraction"
+        },
+        {
+          "role": "placeholder",
+          "content": "tool_response_attraction"
+        },
+        {
+          "role": "assistant",
+          "content": "{{ attraction_name }} je {{ attraction_type }} na adrese {{ attraction_address }} {{ attraction_area_adj }} části města.{{ attraction_fee_info }} Chcete znát další informace?"
+        },
+        {
+          "role": "user",
+          "content": "Je {{ attraction_name }} {{ asked_direction }} od {{ restaurant_name }}?"
+        }
+      ]
+    ]
+  }
+}

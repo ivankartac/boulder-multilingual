@@ -1,15 +1,15 @@
 """Generate benchmark datasets using the benchmark synthesizer.
 
 Usage:
-    # Generate all tasks (100 examples each, default):
-    python scripts/generate_benchmark.py -t data/dialogue_templates.json -o data/benchmark/
+    # Generate all tasks (100 examples each, default); writes to data/benchmark/<language>/<task>.json:
+    python scripts/generate_benchmark.py -t data/dialogue_templates/en.json -o data/benchmark/ --language en
 
     # Generate specific tasks:
-    python scripts/generate_benchmark.py -t data/dialogue_templates.json -o data/benchmark/ \
+    python scripts/generate_benchmark.py -t data/dialogue_templates/en.json -o data/benchmark/ \
         --tasks train_ticket_price directional_relations
 
     # Custom number of examples and seed:
-    python scripts/generate_benchmark.py -t data/dialogue_templates.json -o data/benchmark/ \
+    python scripts/generate_benchmark.py -t data/dialogue_templates/en.json -o data/benchmark/ \
         -n 50 --seed 123
 """
 
@@ -33,7 +33,12 @@ from boulder.benchmark_synthesizer import (
 
 logger = logging.getLogger(__name__)
 
-# Maps task name -> (generator class, template key in the dialogue templates file, answer_type)
+# Maps task name -> (generator class, template key in the dialogue templates file,
+# answer_type)
+#
+# The order here is important: a task's position seeds its RNG (see TASK_ORDER
+# below), so reordering or inserting an entry changes the data every later task
+# generates. New tasks should be added at the end.
 TASK_REGISTRY = {
     "train_ticket_price": (TrainPriceGenerator, "train_ticket_price", "amount"),
     "accommodation_price": (HotelPriceGenerator, "accommodation_price", "amount"),
@@ -45,28 +50,35 @@ TASK_REGISTRY = {
     "shortest_walking_path": (HotelAttractionWalkingOrderGenerator, "shortest_walking_path", "order"),
 }
 
+TASK_ORDER = list(TASK_REGISTRY)
+
 
 def generate_task(
     task_name: str,
     generator_cls: type,
     templates: list[list[dict]],
-    rng: np.random.Generator,
     n_examples: int,
+    language: str = "en",
+    seed: int = 42,
+    task_index: int = 0,
     max_attempts_factor: int = 10,
 ) -> list[dict]:
-    generator = generator_cls(rng)
+    # Separate RNG for template selection so it doesn't interfere with data generation
+    template_rng = np.random.default_rng([seed, task_index, 0])
+    generator = generator_cls(np.random.default_rng(seed), language=language)
     examples = []
     attempts = 0
     max_attempts = n_examples * max_attempts_factor
 
     while len(examples) < n_examples and attempts < max_attempts:
         attempts += 1
-        template = rng.choice(templates).tolist() if templates else []
+        generator.rng = np.random.default_rng([seed, task_index, attempts])
+        template = template_rng.choice(templates).tolist() if templates else []
         example = generator.generate(dialogue_template=template)
         if example is None:
             logger.debug("Task %s: attempt %d returned None, retrying", task_name, attempts)
             continue
-        example["id"] = len(examples)
+        example = {"id": len(examples), **example}
         examples.append(example)
 
     if len(examples) < n_examples:
@@ -81,13 +93,13 @@ def generate_task(
 def main():
     parser = argparse.ArgumentParser(description="Generate benchmark datasets")
     parser.add_argument("-t", "--templates", required=True, help="Path to a dialogue templates file")
-    parser.add_argument("-o", "--output-dir", required=True, help="Output directory for benchmark JSON files")
+    parser.add_argument("-o", "--output-dir", required=True, help="Root output directory; files are written to <output-dir>/<language>/<task>.json")
     parser.add_argument("-n", "--num-examples", type=int, default=100, help="Number of examples per task (default: 100)")
-    parser.add_argument("--tasks", nargs="+", choices=list(TASK_REGISTRY.keys()),
-                        help="Tasks to generate (default: all)")
+    parser.add_argument("--tasks", nargs="+", choices=list(TASK_REGISTRY.keys()), help="Tasks to generate (default: all)")
     parser.add_argument("--seed", type=int, default=42, help="Random seed (default: 42)")
+    parser.add_argument("--language", default="en", help="Language for localized strings (default: en)")
     parser.add_argument("--num-paraphrases", type=int, default=9,
-                        help="Max paraphrases to use per task (default: 9)")
+                        help="Max new paraphrases to use per task (default: 9)")
     parser.add_argument("-v", "--verbose", action="store_true", help="Enable debug logging")
     args = parser.parse_args()
 
@@ -99,14 +111,14 @@ def main():
     with open(args.templates) as f:
         all_templates = json.load(f)
 
-    output_dir = Path(args.output_dir)
+    output_dir = Path(args.output_dir) / args.language
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    rng = np.random.default_rng(args.seed)
     tasks = args.tasks or list(TASK_REGISTRY.keys())
 
     for task_name in tasks:
         generator_cls, template_key, answer_type = TASK_REGISTRY[task_name]
+        task_index = TASK_ORDER.index(task_name)
 
         template_data = all_templates.get(template_key, {})
         original = template_data.get("original", [])
@@ -115,13 +127,17 @@ def main():
 
         logger.info("Generating %s (%d templates, %d examples)", task_name, len(templates), args.num_examples)
 
-        examples = generate_task(task_name, generator_cls, templates, rng, args.num_examples)
+        examples = generate_task(
+            task_name, generator_cls, templates, args.num_examples,
+            language=args.language, seed=args.seed, task_index=task_index,
+        )
 
         dataset = {
             "examples": examples,
             "metadata": {
                 "task_name": task_name,
                 "answer_type": answer_type,
+                "language": args.language,
             },
         }
 
